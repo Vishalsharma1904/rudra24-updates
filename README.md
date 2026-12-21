@@ -2,15 +2,13 @@
 
 Public Windows installers and cryptographically signed update files for Rudra24 AI.
 
-## Download
+## Download for Windows
 
-[Download Rudra24 AI 1.0.12 for Windows x64](https://github.com/Vishalsharma1904/rudra24-updates/releases/download/v1.0.12/Rudra24-AI-Setup-1.0.12.exe)
+[Download Rudra24 AI 1.0.125 for Windows x64](https://github.com/Vishalsharma1904/rudra24-updates/releases/download/v1.0.125/Rudra24-AI-Setup-1.0.125.exe)
 
-[Latest installer release](https://github.com/Vishalsharma1904/rudra24-updates/releases/latest)
+This is the installer linked by the [Rudra24 BGA-Tool website](https://leadgenai.rudra24secure.com/). Other builds are available in the [release archive](https://github.com/Vishalsharma1904/rudra24-updates/releases). Automatic updates are handled separately.
 
-The published installer is version **1.0.12**, as embedded in the binary. It includes its Python engine.
-
-## Integrity
+## Historical integrity notes for version 1.0.12
 
 The installer release includes `SHA256SUMS.txt`, a detached Ed25519 installer signature (`.exe.sig`), and `update-public-key.pem`. The public key matches the update trust pinned inside the installer.
 
