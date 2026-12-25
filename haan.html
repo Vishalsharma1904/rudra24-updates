@@ -1,4 +1,4 @@
-<!doctype html><html lang="hi-Latn"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Rudra24 Drop</title><link rel="icon" href="icon64.png">
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Rudra24 Drop</title><link rel="icon" href="icon64.png">
 <style>
 @font-face{font-family:Anek;src:url(anek.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
 *{box-sizing:border-box;margin:0}body{min-height:100svh;display:grid;place-items:center;padding:24px;font:460 18px/1.5 Anek,"Segoe UI",Roboto,sans-serif;color:#1b1b19;background:radial-gradient(70vw 26rem at 6% 0,#f9f9f7,#f9f9f700 72%),radial-gradient(70vw 26rem at 98% 100%,#f9f9f7,#f9f9f700 72%),radial-gradient(60vw 24rem at 96% 0,#f9f9f7,#f9f9f700 72%),#fbf8f2}
@@ -6,10 +6,10 @@ main{width:min(420px,100%);text-align:center}.o{position:relative;width:108px;he
 h1{font-size:34px;line-height:1.12;font-weight:600;text-wrap:balance;margin-bottom:12px}p{color:#5f5f5a;text-wrap:pretty}button{width:100%;height:64px;margin:28px 0 16px;border:0;border-radius:32px;background:#1b1b19;color:#fff;font:640 20px Anek,"Segoe UI",sans-serif;box-shadow:0 12px 28px #1b1b1947;cursor:pointer;transition:transform .12s}button:active{transform:scale(.97)}button:focus-visible{outline:3px solid #1b1b19;outline-offset:3px}button[hidden]{display:none}small{font-size:15px;color:#5f5f5a}
 @media(prefers-reduced-motion:reduce){.o i{animation:none}}
 </style>
-<main><div class="o"><i></i><i></i><img src="icon64.png" alt=""></div><h1 id="h">Ek second</h1><p id="p" role="status"></p><button id="b" hidden>Haan, main hi hoon</button><small id="s"></small></main>
+<main><div class="o"><i></i><i></i><img src="icon64.png" alt=""></div><h1 id="h">One second</h1><p id="p" role="status"></p><button id="b" hidden>Yes, that's me</button><small id="s"></small></main>
 <script>
-const $=i=>document.getElementById(i),link=location.hash.slice(1),ask=a=>fetch('https://vuoazkjoenshzvflnmum.supabase.co/functions/v1/drop',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({a,link})}).then(r=>r.json()).catch(()=>({e:'Internet nahi chal raha. Page phir se kholo.'}));
-const bad=v=>{$('h').textContent='Ye nahi khula';$('p').textContent=v.e;$('s').textContent='';$('b').hidden=true},done=v=>{$('h').textContent='Ho gaya';$('p').textContent=v.device+' pe Rudra24 Drop khud khul raha hai. Ye page band kar do.';$('s').textContent='';$('b').hidden=true};
-ask('look').then(v=>{if(v.e)return bad(v);if(v.ok)return done(v);$('h').textContent=v.device+' pe aap ho?';$('p').textContent=v.email+' wahan chalu ho jayega.';$('s').textContent='Aapne nahi maanga tha to ye page band kar do.';$('b').hidden=false});
+const $=i=>document.getElementById(i),link=location.hash.slice(1),ask=a=>fetch('https://vuoazkjoenshzvflnmum.supabase.co/functions/v1/drop',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({a,link})}).then(r=>r.json()).catch(()=>({e:'No internet connection. Open the page again.'}));
+const bad=v=>{$('h').textContent='This didn\'t open';$('p').textContent=v.e;$('s').textContent='';$('b').hidden=true},done=v=>{$('h').textContent='Done';$('p').textContent='Rudra24 Drop is opening on '+v.device+'. You can close this page.';$('s').textContent='';$('b').hidden=true};
+ask('look').then(v=>{if(v.e)return bad(v);if(v.ok)return done(v);$('h').textContent='Is this you on '+v.device+'?';$('p').textContent='This turns on '+v.email+' there.';$('s').textContent='Didn\'t ask for this? Just close the page.';$('b').hidden=false});
 $('b').onclick=async()=>{$('b').disabled=true;const v=await ask('open');$('b').disabled=false;v.e?bad(v):done(v)};
 </script></html>
