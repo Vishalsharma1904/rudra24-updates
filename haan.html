@@ -10,6 +10,6 @@ h1{font-size:34px;line-height:1.12;font-weight:720;text-wrap:balance;margin-bott
 <script>
 const $=i=>document.getElementById(i),link=location.hash.slice(1),ask=a=>fetch('https://vuoazkjoenshzvflnmum.supabase.co/functions/v1/drop',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({a,link})}).then(r=>r.json()).catch(()=>({e:'Internet nahi chal raha. Page phir se kholo.'}));
 const bad=v=>{$('h').textContent='Ye nahi khula';$('p').textContent=v.e;$('s').textContent='';$('b').hidden=true},done=v=>{$('h').textContent='Ho gaya';$('p').textContent=v.device+' pe Rudra24 Drop khud khul raha hai. Ye page band kar do.';$('s').textContent='';$('b').hidden=true};
-ask('look').then(v=>{if(v.e)return bad(v);if(v.ok)return done(v);$('h').textContent=v.device+' pe aap ho?';$('p').textContent=v.email+' wahan chalu ho jayega.';$('s').textContent='Aapne nahi maanga tha to ye page band kar do.';$('b').hidden=false;$('b').focus()});
+ask('look').then(v=>{if(v.e)return bad(v);if(v.ok)return done(v);$('h').textContent=v.device+' pe aap ho?';$('p').textContent=v.email+' wahan chalu ho jayega.';$('s').textContent='Aapne nahi maanga tha to ye page band kar do.';$('b').hidden=false});
 $('b').onclick=async()=>{$('b').disabled=true;const v=await ask('open');$('b').disabled=false;v.e?bad(v):done(v)};
 </script></html>
