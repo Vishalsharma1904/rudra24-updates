@@ -1,0 +1,23 @@
+api 34 14
+
+## live site
+try 0 Success
+before 25 alive True
+left 
+27 after s 22
+alive True
+log ['12-27 15:13:45.244   543   574 I ActivityManager: Force stopping com.rudra24.boost2 appid=10112 user=-1: installPackageLI', '12-27 15:13:45.244   543   574 I ActivityManager: Killing 3068:com.rudra24.boost2/u0a112 (adj 700): stop com.rudra24.boost2 due to installPackageLI', '12-27 15:13:45.275   543   574 W ActivityTaskManager: Force removing ActivityRecord{6f803ec u0 com.rudra24.boost2/com.rudra24.boost.MainActivity t5 f}}: app died, no saved state', 'arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-version-name:2.7.0,app-version-code:27,art-version:340818082', 'arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-version-name:2.7.0,app-version-code:27,art-version:340818082', 'mpact-dex-level=none --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --comments=app-version-name:2.7.0,app-version-code:27,art-version:340818082']
+try 1 Success
+before 25 alive True
+left 
+27 after s 22
+alive True
+log ['12-27 15:14:33.312   543   574 I ActivityManager: Force stopping com.rudra24.boost2 appid=10113 user=-1: installPackageLI', '12-27 15:14:33.313   543   574 I ActivityManager: Killing 3576:com.rudra24.boost2/u0a113 (adj 700): stop com.rudra24.boost2 due to installPackageLI', '12-27 15:14:33.348   543   574 W ActivityTaskManager: Force removing ActivityRecord{64927c4 u0 com.rudra24.boost2/com.rudra24.boost.MainActivity t6 f}}: app died, no saved state', 'arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-version-name:2.7.0,app-version-code:27,art-version:340818082', 'arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-version-name:2.7.0,app-version-code:27,art-version:340818082', 'mpact-dex-level=none --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --comments=app-version-name:2.7.0,app-version-code:27,art-version:340818082']
+try 2 Success
+before 25 alive True
+left 
+27 after s 22
+alive True
+log ['12-27 15:15:21.392   543   574 I ActivityManager: Force stopping com.rudra24.boost2 appid=10114 user=-1: installPackageLI', '12-27 15:15:21.392   543   574 I ActivityManager: Killing 3968:com.rudra24.boost2/u0a114 (adj 700): stop com.rudra24.boost2 due to installPackageLI', '12-27 15:15:21.420   543   574 W ActivityTaskManager: Force removing ActivityRecord{75670ef u0 com.rudra24.boost2/com.rudra24.boost.MainActivity t7 f}}: app died, no saved state', 'arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-version-name:2.7.0,app-version-code:27,art-version:340818082', 'arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-version-name:2.7.0,app-version-code:27,art-version:340818082', 'mpact-dex-level=none --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --comments=app-version-name:2.7.0,app-version-code:27,art-version:340818082']
+crashes []
+died ['12-27 15:13:45.244   543   574 I am_kill : [0,3068,com.rudra24.boost2,700,stop com.rudra24.boost2 due to installPackageLI]', '12-27 15:13:47.182   543   574 I am_kill : [0,3457,com.rudra24.boost2,905,stop com.rudra24.boost2 due to deletePackageX]', '12-27 15:14:33.313   543   574 I am_kill : [0,3576,com.rudra24.boost2,700,stop com.rudra24.boost2 due to installPackageLI]', '12-27 15:14:35.320   543   574 I am_kill : [0,3853,com.rudra24.boost2,905,stop com.rudra24.boost2 due to deletePackageX]', '12-27 15:15:21.392   543   574 I am_kill : [0,3968,com.rudra24.boost2,700,stop com.rudra24.boost2 due to installPackageLI]']
