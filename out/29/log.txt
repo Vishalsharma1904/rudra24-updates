@@ -1,0 +1,50 @@
+api 29 10
+
+## upgrade 2.5 > 2.6 > 2.7
+r25 Success
+ version 25 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+r26 Success
+ version 26 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+r27 Success
+ version 27 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+crashes []
+
+## button, permission not given yet
+Success
+texts []
+tap Update
+tap None
+top com.rudra24.boost2/com.rudra24.boost.MainActivity
+confirm Update
+28 after s None
+version 27 top com.rudra24.boost2/com.rudra24.boost.MainActivity
+note ['USB debugging connected', 'Charging this device via USB']
+crashes []
+
+## button, permission given
+Success
+tap Update
+tap None
+confirm Update
+28 after s None
+top com.rudra24.boost2/com.rudra24.boost.MainActivity
+note ['USB debugging connected', 'Charging this device via USB']
+texts ['Rudra24 Boost phone preview', 'Rudra24 Boost', 'Update', '45', '%', 'RAM used', 'RAM is comfortable', '1.1 GB RAM free, 5.9 GB storage free', 'Clean', 'Only junk and exact extra copies are removed', 'Version 2.8.0 is here', 'One tap, a few seconds']
+crashes []
+
+## by itself after leaving
+Success
+28 after s None
+job kept True
+crashes []
+
+## scheduled check
+Success
+Running job [FORCED]
+version 27
+note ['Update 2.8.0 is ready', 'USB debugging connected', 'Charging this device via USB']
+tap Update 2.8.0 is ready
+top com.android.settings/.Settings$ManageAppExternalSourcesActivity
+Running job [FORCED]
+by job alone, 28 after s None
+crashes []
