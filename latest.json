@@ -1,9 +1,9 @@
 {
- "versionCode": 24,
- "version": "2.4.0",
+ "versionCode": 25,
+ "version": "2.5.0",
  "apk": "Rudra24-Boost.apk",
- "sha256": "cdf6f5be7c6a1be88aabe8c10a4bab5181045facf6121d7ed913b1ba1175126b",
+ "sha256": "293b1e3d998de0fc71ba0d0002c1e310264275e9bd65091cbb56d2ce56c496a1",
  "size": 422765,
- "notesEn": "Updates arrive by themselves.",
- "notesHi": "Update ab apne aap aayenge."
+ "notesEn": "One-time setup for auto update.",
+ "notesHi": "Auto update ek baar chalu karein."
 }
