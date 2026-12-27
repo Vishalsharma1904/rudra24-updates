@@ -66,11 +66,8 @@ def native(): # the notification and the small sheet, which don't use the web vi
     if api<31: say('confirm',tap('Update|Install'))
     say('28 after s',wait(28,60)); time.sleep(5); shot('sheet-after'); say('note',re.findall(r'android.title=\S+ \(([^)]*)\)',sh('dumpsys notification --noredact'))[:3]); launch(); time.sleep(25); shot('open-after'); say('note after opening',re.findall(r'android.title=\S+ \(([^)]*)\)',sh('dumpsys notification --noredact'))[:3])
     say('console',[l[-160:] for l in sh('logcat -d -s chromium').splitlines() if 'CONSOLE' in l][-8:])
-def live(): # the real 2.5 and the real site: nobody presses anything
-    sha=subprocess.run("curl -s https://rudra24-boost.vercel.app/latest.json; for f in Rudra24-Boost-2.7.apk Rudra24-Boost.apk; do curl -sL https://rudra24-boost.vercel.app/$f | sha256sum; done",shell=True,capture_output=True,text=True).stdout; say(sha)
-    say(inst('test/r25.apk')); sh(f'appops set {P} REQUEST_INSTALL_PACKAGES allow'); sh(f'pm grant {P} android.permission.POST_NOTIFICATIONS'); launch(); time.sleep(20); say('before',ver()); shot('live-25')
-    if api>=31: sh('input keyevent 3')
-    else: say('tap',tap('Update')); time.sleep(8); say('confirm',tap('Install'))
-    say('27 after s',wait(27,90)); launch(); time.sleep(25); shot('live-27'); say('top',top(),'alive',bool(sh(f'pidof {P}')))
-    say('tap',tap('Update')); time.sleep(2); say('tap',tap('Update now')); time.sleep(3); shot('newest'); say('texts',[t for t,*_ in nodes() if t][:6])
+def live():
+    for n in range(3):
+        subprocess.run(['adb','uninstall',P],capture_output=True); say('try',n,inst('test/r25.apk')); sh(f'appops set {P} REQUEST_INSTALL_PACKAGES allow'); sh('logcat -c'); launch(); time.sleep(25); say('before',ver(),'alive',bool(sh(f'pidof {P}'))); say('left' ,sh('input keyevent 3')); say('27 after s',wait(27,90)); say('alive',bool(sh(f'pidof {P}')))
+        say('log',[l[-190:] for l in sh('logcat -d').splitlines() if 'boost2' in l and re.search('nstall|ession|died|kill|freez|Freez',l)][-14:])
 part('live site',live)
