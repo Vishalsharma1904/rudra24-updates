@@ -1,0 +1,70 @@
+api 34 14
+
+## upgrade 2.5 > 2.6 > 2.7
+r25 Success
+ version 25 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+r26 Success
+ version 26 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+r27 Success
+ version 27 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+crashes []
+died ['12-27 14:26:13.608   541   570 I am_kill : [0,3071,com.rudra24.boost2,0,stop com.rudra24.boost2 due to installPackageLI]', '12-27 14:26:42.402   541   570 I am_kill : [0,3350,com.rudra24.boost2,0,stop com.rudra24.boost2 due to installPackageLI]']
+
+## button, permission not given yet
+Success
+texts []
+tap Update
+tap Update now
+top com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity
+switch None
+appop REQUEST_INSTALL_PACKAGES: deny; rejectTime=+32s309ms ago alive True
+top after back com.rudra24.boost2/com.rudra24.boost.MainActivity
+28 after s None
+version 27 top com.rudra24.boost2/com.rudra24.boost.MainActivity
+note ['Serial console enabled', 'Configure AT Translated Set 2 keyboard']
+crashes []
+died ['12-27 14:27:11.280   541   570 I am_kill : [0,3527,com.rudra24.boost2,0,stop com.rudra24.boost2 due to deletePackageX]']
+
+## button, permission given
+Success
+tap Update
+tap Update now
+28 after s 2
+top com.android.fakesystemapp/.launcher.EmptyHomeActivity
+note ['Updated to 2.8.0', 'Serial console enabled', 'Configure AT Translated Set 2 keyboard']
+texts []
+crashes []
+died ['12-27 14:30:03.399   541   570 I am_kill : [0,3758,com.rudra24.boost2,0,stop com.rudra24.boost2 due to deletePackageX]', '12-27 14:30:40.202   541   570 I am_kill : [0,4393,com.rudra24.boost2,0,stop com.rudra24.boost2 due to installPackageLI]']
+
+## by itself after leaving
+Success
+28 after s 20
+job kept True
+crashes []
+died ['12-27 14:30:59.009   541   570 I am_kill : [0,4629,com.rudra24.boost2,0,stop com.rudra24.boost2 due to deletePackageX]', '12-27 14:31:27.833   541   570 I am_kill : [0,4865,com.rudra24.boost2,700,stop com.rudra24.boost2 due to installPackageLI]']
+
+## scheduled check
+Success
+Running job [FORCED]
+version 27
+note ['Update 2.8.0 is ready', 'Serial console enabled', 'Configure AT Translated Set 2 keyboard']
+tap None
+top com.android.fakesystemapp/.launcher.EmptyHomeActivity
+Success
+before 27 alive False
+Running job [FORCED]
+by job alone, 28 after s 2
+crashes []
+died ['12-27 14:31:32.200   541   570 I am_kill : [0,5024,com.rudra24.boost2,905,stop com.rudra24.boost2 due to deletePackageX]', '12-27 14:31:43.904   541  2010 I am_kill : [0,5136,com.rudra24.boost2,700,kill background]', '12-27 14:32:18.451   541   570 I am_kill : [0,5261,com.rudra24.boost2,915,stop com.rudra24.boost2 due to deletePackageX]', '12-27 14:32:33.156   541   953 I am_kill : [0,5437,com.rudra24.boost2,700,kill background]', '12-27 14:32:34.895   541   570 I am_kill : [0,5578,com.rudra24.boost2,905,stop com.rudra24.boost2 due to installPackageLI]']
+
+## from the notification
+Success
+tap None
+switch None
+sheet []
+28 after s None
+note ['Update 2.8.0 is ready', 'Serial console enabled', 'Configure AT Translated Set 2 keyboard']
+note after opening ['Serial console enabled', 'Configure AT Translated Set 2 keyboard']
+console ['t used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.", source: file:///android_asset/web/index.html (35)', 't used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.", source: file:///android_asset/web/index.html (35)', 't used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.", source: file:///android_asset/web/index.html (35)', 't used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.", source: file:///android_asset/web/index.html (35)', 'the window\'s load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source: file:///android_asset/web/index.html (0)', 'the window\'s load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source: file:///android_asset/web/index.html (0)', 'the window\'s load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source: file:///android_asset/web/index.html (0)', 'the window\'s load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source: file:///android_asset/web/index.html (0)']
+crashes []
+died ['12-27 14:32:36.359   541   570 I am_kill : [0,5617,com.rudra24.boost2,905,stop com.rudra24.boost2 due to deletePackageX]', '12-27 14:32:52.016   541   555 I am_kill : [0,5717,com.rudra24.boost2,700,kill background]']
