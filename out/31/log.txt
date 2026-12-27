@@ -1,0 +1,59 @@
+api 31 12
+
+## upgrade 2.5 > 2.6 > 2.7
+r25 Success
+ version 25 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+r26 Success
+ version 26 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+r27 Success
+ version 27 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+crashes []
+died ['12-27 13:54:21.532   547   596 I am_kill : [0,5152,com.rudra24.boost2,0,stop com.rudra24.boost2 due to installPackageLI]', '12-27 13:54:51.914   547   596 I am_kill : [0,6240,com.rudra24.boost2,0,stop com.rudra24.boost2 due to installPackageLI]']
+
+## button, permission not given yet
+Success
+texts []
+tap Update
+tap by place
+top com.android.settings/.Settings$ManageAppExternalSourcesActivity
+switch Allow from this source
+appop REQUEST_INSTALL_PACKAGES: allow alive True
+top after back com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+reopened by hand
+28 after s 0
+version 28 top com.rudra24.boost2/com.rudra24.boost.MainActivity
+note ['Updated to 2.8.0', 'Serial console enabled']
+crashes []
+died ['12-27 13:55:22.009   547   596 I am_kill : [0,6741,com.rudra24.boost2,0,stop com.rudra24.boost2 due to deletePackageX]', '12-27 13:56:18.273   547   596 I am_kill : [0,7056,com.rudra24.boost2,0,stop com.rudra24.boost2 due to installPackageLI]']
+
+## button, permission given
+Success
+tap Update
+tap by place
+28 after s 2
+top com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+note ['Updated to 2.8.0', 'Serial console enabled']
+texts []
+crashes []
+died ['12-27 13:56:29.967   547   596 I am_kill : [0,7772,com.rudra24.boost2,0,stop com.rudra24.boost2 due to deletePackageX]', '12-27 13:57:13.417   547   596 I am_kill : [0,8060,com.rudra24.boost2,0,stop com.rudra24.boost2 due to installPackageLI]']
+
+## by itself after leaving
+Success
+28 after s 23
+job kept True
+crashes []
+died ['12-27 13:57:32.983   547   596 I am_kill : [0,8339,com.rudra24.boost2,0,stop com.rudra24.boost2 due to deletePackageX]', '12-27 13:58:03.243   547   596 I am_kill : [0,8597,com.rudra24.boost2,700,stop com.rudra24.boost2 due to installPackageLI]']
+
+## scheduled check
+Success
+Running job [FORCED]
+version 27
+note ['Update 2.8.0 is ready', 'Serial console enabled']
+tap Update 2.8.0 is ready
+top com.android.settings/.Settings$ManageAppExternalSourcesActivity
+Success
+before 27 alive False
+Running job [FORCED]
+by job alone, 28 after s 2
+crashes []
+died ['12-27 13:58:09.668   547   596 I am_kill : [0,8796,com.rudra24.boost2,905,stop com.rudra24.boost2 due to deletePackageX]', '12-27 13:58:21.881   547   656 I am_kill : [0,8928,com.rudra24.boost2,700,kill background]', '12-27 13:58:46.553   547   596 I am_kill : [0,9055,com.rudra24.boost2,900,stop com.rudra24.boost2 due to deletePackageX]', '12-27 13:59:02.133   547  1869 I am_kill : [0,9222,com.rudra24.boost2,700,kill background]', '12-27 13:59:03.582   547   596 I am_kill : [0,9363,com.rudra24.boost2,905,stop com.rudra24.boost2 due to installPackageLI]']
