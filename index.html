@@ -110,6 +110,8 @@ dialog img{position:absolute;left:50%;top:calc(50% + 30px);transform:translate(-
 dialog button{position:fixed;top:14px;right:14px;min-height:44px;padding:0 20px;border-radius:99px;border:0;background:var(--ink);color:#fff;font-weight:600}
 @media(min-width:860px){.navl{display:block}.widgets{grid-template-columns:.85fr 1.15fr;text-align:left}.widgets p{margin-left:0}.install{grid-template-columns:1fr 1fr}.phones{justify-content:center;overflow:visible;flex-wrap:nowrap}.phones figure:nth-child(even){transform:translateY(36px)}.demo{padding:48px}.tap{display:none}}
 @media(max-width:640px){.f-care{display:none}.win{width:94%!important}.f-phone{width:31%}.f-notch{width:26%}.stage{padding-bottom:64px;margin-top:40px}.shelf{height:390px}.shelf .c{top:170px}}
+.duo{display:flex;gap:18px;align-items:flex-start;justify-content:center;width:100%}.duo img{width:min(48%,340px);height:auto}
+@media(max-width:640px){.duo{flex-direction:column;align-items:center;gap:6px}.duo img{width:min(100%,330px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
 </style></head><body>
 <nav><div class="wrap"><a class="brand" href="#top"><svg viewBox="18 18 72 72" width="34" height="34" aria-hidden="true"><rect x="18" y="18" width="72" height="72" rx="20" fill="#f6e4db"/><g fill="none" stroke-width="5"><circle cx="54" cy="54" r="24" stroke="#e8cdbf"/><path d="M54 30A24 24 0 1 1 30 54" stroke="#b5532f" stroke-linecap="round"/></g><path fill="#b5532f" d="M52.5 68H51l1.500-10.500H47.250c-1.320 0-.5-1.120-.470-1.170C48.720 52.400 51.630 47.300 55.500 40.500H57l-1.500 10.500h5.270c.6 0 .930.290.6.990C55.450 62.330 52.500 68 52.500 68z"/></svg>Rudra24 Boost</a><a class="navl" href="#pc">PC app</a><a class="navl" href="#phone">Phone app</a><a class="navl" href="#install">Install</a><a class="pill" href="#get">Download</a></div><div id="bar"></div></nav>
@@ -136,6 +138,13 @@ dialog button{position:fixed;top:14px;right:14px;min-height:44px;padding:0 20px;
 <section class="wrap block widgets">
 <div class="rv"><h2>Screen ke kone mein, raaste se door</h2><p>Chhoti window se ek click mein Optimize. Auto care widget aur upar wali patti memory ka haal dikhate rehte hain.</p></div>
 <div class="shelf rv" style="--w:.1s"><img class="a" src="pc-mini.webp" width="664" height="1064" loading="lazy" alt="PC app ki chhoti window"><img class="b" src="pc-care.webp" width="590" height="225" loading="lazy" alt="Auto care widget"><img class="c" src="pc-notch.webp" width="370" height="62" loading="lazy" alt="Screen ke upar memory dikhane wali patti"></div>
+</section>
+
+<section class="wrap block widgets" id="pcwidget">
+<div class="rv"><h2>PC widget: app khole bina sab kuch</h2><p>RAM, safai, battery, suraksha aur internet, paanch kaam ek chhoti window se. Alag alag bhi chalayein ya "Fix everything" se saath mein.</p>
+<p style="margin-top:22px"><a class="go" style="display:inline-flex;align-items:center;text-decoration:none" href="Rudra24BoostWidget.exe" download>PC widget download karein</a></p>
+<p style="font-size:13px;margin-top:14px">Windows 10 aur 11, 198 KB. Khatra jaanch Windows Defender ke saath doosri nazar hai. DNS badalne par Windows ek baar ijazat maangega. Screen mein dikhne wale numbers sample hain.</p></div>
+<div class="duo rv" style="--w:.1s"><img src="pc-widget-kaam.webp" width="784" height="612" loading="lazy" alt="PC widget kaam karte hue: Security 62 percent, Internet 35 percent aur Stop button"><img src="pc-widget-report.webp" width="784" height="1232" loading="lazy" alt="PC widget ki report: RAM, Clean, Battery, Security aur Internet"></div>
 </section>
 
 <section class="wrap block">
@@ -167,7 +176,7 @@ dialog button{position:fixed;top:14px;right:14px;min-height:44px;padding:0 20px;
 
 <section class="wrap block last" id="get"><h2 class="rv">Abhi download karein</h2><div class="downloads"><a class="dl pc" href="Rudra24Boost.exe" download><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.500" y="5" width="15" height="10.500" rx="1.500"/><path d="M2.500 19h19"/></svg><span><b>PC app download karein</b><small>Windows 10/11, version 2.0.0, 4.1 MB</small></span></a><a class="dl ph" href="Rudra24-Boost-2.6.apk" download><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.500h2"/></svg><span><b>Phone app download karein</b><small>Android 8+, version 2.6, 0.5 MB</small></span></a></div></section>
 </main>
-<footer class="wrap"><details><summary>File ki jaanch ke liye SHA-256</summary>APK: b0f1515bf042f3cdc030f2ed1db9a410f3d958e8beb0d4dab7a405068b513632<br>EXE: 8e80b5f6c5d9e5b098bd43269d5f400860b6151e7965faeea744d98e211dce35</details></footer>
+<footer class="wrap"><details><summary>File ki jaanch ke liye SHA-256</summary>APK: b0f1515bf042f3cdc030f2ed1db9a410f3d958e8beb0d4dab7a405068b513632<br>EXE: 8e80b5f6c5d9e5b098bd43269d5f400860b6151e7965faeea744d98e211dce35<br>PC widget: b8a5ddf29f05c40e9c74ad8100bc19e37c64847f90ffce8c54b5e4b9f4b10646</details></footer>
 <dialog id="zoom" aria-label="Badi screen"><div class="pan"><img alt=""></div><button>Band karein</button></dialog>
 <script>
 (function(){
