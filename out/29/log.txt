@@ -1,0 +1,57 @@
+api 29 10
+
+## upgrade 2.5 > 2.6 > 2.7
+r25 Success
+ version 25 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+r26 Success
+ version 26 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+r27 Success
+ version 27 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+crashes []
+died ['12-27 13:54:04.763  1947  1975 I am_kill : [0,4665,com.rudra24.boost2,0,stop com.rudra24.boost2]', '12-27 13:54:35.150  1947  1975 I am_kill : [0,6737,com.rudra24.boost2,0,stop com.rudra24.boost2]']
+
+## button, permission not given yet
+Success
+texts []
+tap Update
+tap by place
+top com.rudra24.boost2/com.rudra24.boost.MainActivity
+confirm Update
+28 after s None
+version 27 top com.rudra24.boost2/com.rudra24.boost.MainActivity
+note ['USB debugging connected', 'Charging this device via USB']
+crashes []
+died ['12-27 13:55:05.158  1947  1975 I am_kill : [0,6941,com.rudra24.boost2,0,stop com.rudra24.boost2]']
+
+## button, permission given
+Success
+tap Update
+tap by place
+confirm Update
+28 after s None
+top com.rudra24.boost2/com.rudra24.boost.MainActivity
+note ['USB debugging connected', 'Charging this device via USB']
+texts ['Rudra24 Boost phone preview', 'Rudra24 Boost', 'Update', '43', '%', 'RAM used', 'RAM is comfortable', '2.4 GB RAM free, 5.9 GB storage free', 'Clean', 'Only junk and exact extra copies are removed', 'Version 2.8.0 is here', 'One tap, a few seconds']
+crashes []
+died ['12-27 13:57:41.084  1947  1975 I am_kill : [0,7399,com.rudra24.boost2,0,stop com.rudra24.boost2]']
+
+## by itself after leaving
+Success
+28 after s None
+job kept True
+crashes []
+died ['12-27 14:00:18.955  1947  1975 I am_kill : [0,8042,com.rudra24.boost2,0,stop com.rudra24.boost2]']
+
+## scheduled check
+Success
+Running job [FORCED]
+version 27
+note ['Update 2.8.0 is ready', 'USB debugging connected', 'Charging this device via USB']
+tap Update 2.8.0 is ready
+top com.android.settings/.Settings$ManageAppExternalSourcesActivity
+Success
+before 27 alive False
+Running job [FORCED]
+by job alone, 28 after s None
+crashes []
+died ['12-27 14:01:50.460  1947  1975 I am_kill : [0,8626,com.rudra24.boost2,700,stop com.rudra24.boost2]', '12-27 14:02:03.416  1947  2226 I am_kill : [0,8978,com.rudra24.boost2,700,kill background]', '12-27 14:02:27.560  1947  1975 I am_kill : [0,9116,com.rudra24.boost2,900,stop com.rudra24.boost2]', '12-27 14:02:44.163  1947  2314 I am_kill : [0,9303,com.rudra24.boost2,700,kill background]']
