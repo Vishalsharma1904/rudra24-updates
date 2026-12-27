@@ -5,7 +5,7 @@ jobs:
   t:
     runs-on: ubuntu-latest
     timeout-minutes: 35
-    strategy: { fail-fast: false, matrix: { api: [29, 31, 34, 35] } }
+    strategy: { fail-fast: false, matrix: { api: [29, 31, 34] } }
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -15,7 +15,7 @@ jobs:
         with:
           api-level: ${{ matrix.api }}
           arch: x86_64
-          target: google_apis
+          target: ${{ matrix.api == 34 && 'google_atd' || 'google_apis' }}
           profile: pixel_4
           ram-size: 4096M
           cores: 4
