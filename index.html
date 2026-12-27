@@ -1,73 +1,227 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rudra24 Boost: phone aur laptop ki safai</title>
-<meta name="description" content="Rudra24 Boost: Android phone ki RAM, cache aur storage ki safai. Windows laptop ke liye bhi download.">
+<title>Rudra24 Boost: PC aur phone ki safai</title>
+<meta name="description" content="Rudra24 Boost se Windows PC aur Android phone ki memory, cache aur storage saaf karein. Dono ke liye download.">
 <meta name="theme-color" content="#FAF8F4">
 <link rel="preload" href="serif600.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="pc-home.webp" as="image">
+<script>document.documentElement.className='js'</script>
 <style>
 @font-face{font-family:S;src:url(serif600.ttf);font-display:swap}@font-face{font-family:T;src:url(sans400.ttf);font-display:swap}@font-face{font-family:T;font-weight:600;src:url(sans600.ttf);font-display:swap}
-:root{color-scheme:light;--paper:#FAF8F4;--ink:#1F1E1A;--soft:#58554C;--line:#E7E2D8;--green:#1F6B4C;--violet:#4F3FA0;--blue:#2C5F8A;--rose:#94405A}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 T,system-ui,sans-serif;-webkit-text-size-adjust:100%}
-.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
-header.wrap{display:flex;align-items:center;gap:10px;padding-top:18px;padding-bottom:6px;font:600 21px S,Georgia,serif}
-h1,h2,h3{font-family:S,Georgia,serif;line-height:1.12;margin:0 0 14px;text-wrap:balance}
-h1{font-size:clamp(38px,6.4vw,64px);letter-spacing:-.015em}h2{font-size:clamp(30px,4vw,42px);letter-spacing:-.01em}h3{font-size:25px}
-p{margin:0 0 16px;color:var(--soft);max-width:46ch}
-.hero{display:grid;gap:34px;padding-top:30px;padding-bottom:56px}
-.hero p{font-size:19px}
-.downloads{display:grid;gap:12px;margin-top:24px;max-width:430px}
-.dl{display:flex;align-items:center;gap:15px;min-height:76px;padding:14px 20px;border-radius:20px;text-decoration:none;background:#fff;color:var(--ink);border:1.5px solid var(--line);transition:transform .15s ease-out,box-shadow .2s}
-.dl svg{flex:none}.dl b{display:block;font-size:17px;line-height:1.35}.dl small{display:block;font-size:13px;line-height:1.4;opacity:.82}
-.dl.ph,.dl.first{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 10px 24px rgba(31,107,76,.22)}
-.windows .dl.ph{background:#fff;color:var(--ink);border-color:var(--line);box-shadow:none}
-.dl:hover{transform:translateY(-2px)}.dl:active{transform:scale(.98)}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
-.stage{position:relative;display:grid;place-items:center;min-height:560px}
-.stage canvas{position:absolute;width:min(100vw,560px);aspect-ratio:1;pointer-events:none}
-.device{position:relative;width:min(300px,78vw);margin:0 auto;padding:8px;background:#fff;border:1px solid var(--line);border-radius:42px;box-shadow:0 30px 60px -22px rgba(62,50,28,.34)}
-.device img{display:block;width:100%;height:auto;border-radius:34px}
-.feat{padding:60px 0}.feat.ram{background:#EEEBF8}.feat.cache{background:#E7F0F7}.feat.store{background:#F7E9ED}
-.ram h2{color:var(--violet)}.cache h2{color:var(--blue)}.store h2{color:var(--rose)}
-.row{display:grid;gap:36px}
-ul{list-style:none;padding:0;margin:0}li{position:relative;padding-left:24px;margin-bottom:10px}
-ul li:before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border-radius:50%;background:currentColor;opacity:.55}
-.note{font-size:13px;text-align:center;margin:22px auto;padding:0 22px}
-.install{display:grid;gap:18px;padding-top:34px;padding-bottom:40px}
-.card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px 24px}
-ol{margin:0;padding-left:22px}ol li{padding-left:4px;margin-bottom:12px}
-.again{text-align:center;padding-top:20px;padding-bottom:40px}.again .downloads{margin-left:auto;margin-right:auto;text-align:left}
-footer.wrap{border-top:1px solid var(--line);padding-top:20px;padding-bottom:36px;font-size:13px;color:var(--soft);word-break:break-all}
+:root{color-scheme:light;--paper:#FAF8F4;--ink:#1F1E1A;--soft:#57544B;--line:#E8E2D7;--clay:#C25B39;--clayd:#A8492A;--green:#1F6B4C;--violet:#4F3FA0;--blue:#2C5F8A;--rose:#94405A;--amber:#9A6A0C;--ease:cubic-bezier(.2,.75,.2,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 T,system-ui,sans-serif;-webkit-text-size-adjust:100%;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1120px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{font-family:S,Georgia,serif;line-height:1.1;margin:0 0 14px;text-wrap:balance}
+h1{font-size:clamp(40px,8vw,80px);letter-spacing:-.022em}h2{font-size:clamp(31px,4.6vw,50px);letter-spacing:-.015em}h3{font-size:24px}
+p{margin:0 auto 16px;color:var(--soft);max-width:56ch;text-wrap:balance}
+a{color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+button{font:inherit;cursor:pointer}
+nav{position:sticky;top:0;z-index:20;background:rgba(250,248,244,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(232,226,215,.8)}
+nav .wrap{display:flex;align-items:center;gap:8px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font:600 20px S,Georgia,serif;margin-right:auto;text-decoration:none;white-space:nowrap}
+.navl{display:none;text-decoration:none;font-size:15px;padding:8px 12px}
+.pill{min-height:40px;display:inline-flex;align-items:center;padding:0 18px;border-radius:99px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+#bar{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--clay);transform-origin:0 50%;transform:scaleX(0)}
+.center{text-align:center}
+.hero{position:relative;padding-top:52px;text-align:center;overflow:hidden}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero>.wrap{position:relative}
+.hero h1 span{display:block}
+.js .hero h1 span,.js .hero .wrap>p,.js .hero .downloads{animation:rise .9s var(--ease) both}
+.js .hero h1 span+span{animation-delay:.1s;color:var(--clay)}.js .hero .wrap>p{animation-delay:.2s;font-size:19px}.js .hero .downloads{animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+.downloads{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.dl{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;min-height:74px;width:min(100%,340px);padding:13px 22px;border-radius:22px;text-align:left;text-decoration:none;background:#fff;border:1.5px solid var(--line);transition:transform .18s var(--ease),box-shadow .25s}
+.dl svg{flex:none}.dl b{display:block;line-height:1.35}.dl small{display:block;font-size:13px;line-height:1.4;opacity:.85}
+.dl.pc{background:var(--clayd);border-color:var(--clayd);color:#fff;box-shadow:0 12px 28px rgba(168,73,42,.28)}
+.android .dl.pc{background:#fff;color:var(--ink);border-color:var(--line);box-shadow:none}
+.android .dl.ph{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 12px 28px rgba(31,107,76,.28)}
+.dl:after{content:"";position:absolute;top:0;bottom:0;width:60px;left:-90px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,60%{transform:translateX(0)}100%{transform:translateX(520px)}}
+.dl:hover{transform:translateY(-3px)}.dl:active{transform:scale(.975)}
+.stage{position:relative;max-width:980px;margin:46px auto 0;padding-bottom:70px;perspective:1600px}
+.screen{filter:drop-shadow(0 34px 44px rgba(66,48,22,.22))}
+#tilt{transform-origin:50% 100%;will-change:transform}
+.js .win{width:90%;animation:rise 1.1s .35s var(--ease) both}.win{width:90%}
+.float{position:absolute;will-change:transform;transform:translate3d(calc(var(--mx,0)*var(--d,10px)),calc(var(--my,0)*var(--d,10px)),0)}
+.float img{filter:drop-shadow(0 18px 26px rgba(66,48,22,.26))}
+.js .float img{animation:pop .9s var(--t,.8s) var(--ease) both,bob 6s var(--t,.8s) ease-in-out infinite alternate}
+@keyframes pop{from{opacity:0;transform:translateY(50px) scale(.9)}}
+@keyframes bob{to{translate:0 -12px}}
+.f-phone{right:0;bottom:8px;width:23%;--d:22px;--t:.75s}
+.f-care{right:1%;top:-26px;width:29%;--d:-18px;--t:1.05s}
+.f-notch{left:36%;top:-16px;width:18%;--d:8px;--t:1.3s}
+.device{padding:2.6% ;background:#fff;border:1px solid var(--line);border-radius:14%/6.6%}
+.f-phone .device{box-shadow:0 24px 44px -14px rgba(62,45,20,.45)}
+.f-phone img{filter:none;border-radius:12%/5.5%}
+section{position:relative}
+.block{padding-top:86px;padding-bottom:30px}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .7s var(--ease),transform .8s var(--ease);transition-delay:var(--w,0s)}.js .rv.in{opacity:1;transform:none}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:6px 20px 14px;margin:18px -20px 0;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{position:relative;overflow:hidden;flex:none;min-height:46px;padding:0 20px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font-weight:600;font-size:15px;transition:color .2s,background .2s,border-color .2s}
+.tabs button[aria-selected=true]{background:var(--c);border-color:var(--c);color:#fff}
+.tabs button i{position:absolute;left:0;bottom:0;height:4px;width:100%;background:rgba(255,255,255,.65);transform:scaleX(0);transform-origin:0}
+.tabs button[aria-selected=true].run i{animation:fill 5s linear forwards}
+@keyframes fill{to{transform:scaleX(1)}}
+.view{position:relative;max-width:940px;margin:6px auto 0;aspect-ratio:1600/1047;border:0;padding:0;background:none;display:block;width:100%}
+.view img{position:absolute;inset:0;width:100%;opacity:0;transform:translateY(18px) scale(.975);transition:opacity .45s var(--ease),transform .6s var(--ease);filter:drop-shadow(0 26px 34px rgba(66,48,22,.2))}
+.view img.on{opacity:1;transform:none}
+#say{text-align:center;min-height:3.4em;margin-top:18px}
+.tap{font-size:13px;text-align:center;margin:0}
+.widgets{display:grid;gap:34px;align-items:center;justify-items:center;text-align:center}
+.shelf{position:relative;width:min(100%,520px);height:500px}
+.shelf img{position:absolute;filter:drop-shadow(0 22px 30px rgba(66,48,22,.22))}
+.shelf .a{width:58%;left:2%;top:40px}.shelf .b{width:60%;right:0;top:10px}.shelf .c{width:36%;right:8%;top:200px}
+.js .shelf img{animation:bob 5s ease-in-out infinite alternate}.shelf .b{animation-delay:-1.6s!important}.shelf .c{animation-delay:-3s!important}
+.demo{background:linear-gradient(180deg,#fff,#F6F1E9);border:1px solid var(--line);border-radius:36px;padding:34px 18px;text-align:center}
+.ringbox{position:relative;width:min(100%,430px);aspect-ratio:1;margin:8px auto}
+.ringbox canvas{width:100%;height:100%}
+.ringbox div{position:absolute;inset:0;display:grid;place-content:center}
+#gb{font:600 clamp(42px,10vw,62px)/1 S,Georgia,serif;font-variant-numeric:tabular-nums}
+#gbl{font-size:14px;color:var(--soft)}
+.go{min-height:56px;padding:0 34px;border-radius:99px;border:0;background:var(--green);color:#fff;font-weight:600;box-shadow:0 10px 24px rgba(31,107,76,.28);transition:transform .15s}
+.go:active{transform:scale(.96)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;font-size:14px;margin:18px 0 0;color:var(--soft)}
+.legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:7px}
+.phones{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 20px 44px;margin:14px -20px 0;scrollbar-width:none}
+.phones::-webkit-scrollbar{display:none}
+.phones figure{flex:0 0 min(72vw,250px);margin:0;scroll-snap-align:center;text-align:center}
+.phones .device{box-shadow:0 26px 40px -20px rgba(62,45,20,.42);transition:transform .3s var(--ease)}
+.phones .device:hover{transform:translateY(-10px)}
+.phones .device img{border-radius:12%/5.5%}
+figcaption{margin-top:14px;font-weight:600;color:var(--c)}figcaption small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+.safe{text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.chips span{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:10px 18px;font-weight:600;font-size:15px}
+.chips svg{color:var(--green)}
+.install{display:grid;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:28px 24px}
+ol{margin:0;padding-left:22px}li{margin-bottom:12px;padding-left:4px}
+.last{text-align:center;padding-bottom:50px}
+footer{border-top:1px solid var(--line);padding-top:20px;padding-bottom:36px;font-size:13px;color:var(--soft);word-break:break-all}
 summary{cursor:pointer;min-height:36px}
-@media(min-width:860px){
-.hero{grid-template-columns:1.15fr .85fr;align-items:center;min-height:640px}
-.row{grid-template-columns:1fr 1fr;align-items:center}.cache .copy{order:2}
-.install{grid-template-columns:1fr 1fr}}
-@media(prefers-reduced-motion:reduce){.dl{transition:none}}
+dialog{border:0;padding:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;background:rgba(250,248,244,.98)}
+dialog .pan{height:100%;position:relative;overflow:hidden}
+dialog img{position:absolute;left:50%;top:calc(50% + 30px);transform:translate(-50%,-50%);width:min(100vw - 24px,(100dvh - 90px)*1.528);max-width:none;height:auto}
+@media(orientation:portrait){dialog img{width:min(100dvh - 100px,(100vw - 24px)*1.528);transform:translate(-50%,-50%) rotate(90deg)}}
+dialog button{position:fixed;top:14px;right:14px;min-height:44px;padding:0 20px;border-radius:99px;border:0;background:var(--ink);color:#fff;font-weight:600}
+@media(min-width:860px){.navl{display:block}.widgets{grid-template-columns:.85fr 1.15fr;text-align:left}.widgets p{margin-left:0}.install{grid-template-columns:1fr 1fr}.phones{justify-content:center;overflow:visible;flex-wrap:nowrap}.phones figure:nth-child(even){transform:translateY(36px)}.demo{padding:48px}.tap{display:none}}
+@media(max-width:640px){.f-care{display:none}.win{width:94%!important}.f-phone{width:31%}.f-notch{width:26%}.stage{padding-bottom:64px;margin-top:40px}.shelf{height:390px}.shelf .c{top:170px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
 </style></head><body>
-<header class="wrap"><svg viewBox="18 18 72 72" width="38" height="38" aria-hidden="true"><rect x="18" y="18" width="72" height="72" rx="20" fill="#f6e4db"/><g fill="none" stroke-width="5"><circle cx="54" cy="54" r="24" stroke="#e8cdbf"/><path d="M54 30A24 24 0 1 1 30 54" stroke="#b5532f" stroke-linecap="round"/></g><path fill="#b5532f" d="M52.5 68H51l1.500-10.500H47.250c-1.320 0-.5-1.120-.470-1.170C48.720 52.400 51.630 47.300 55.500 40.500H57l-1.500 10.500h5.270c.6 0 .930.290.6.990C55.450 62.330 52.500 68 52.500 68z"/></svg>Rudra24 Boost</header>
-<main>
-<div class="wrap hero">
-<div><h1>Phone bhara lage?<br>Ek button se safai.</h1>
-<p>RAM, cache aur storage ek hi jagah par dekhein aur saaf karein. Android phone aur Windows laptop, dono ke liye.</p>
-<div class="downloads"><a class="dl ph" href="Rudra24-Boost.apk" download><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.500h2"/></svg><span><b>Phone app download karein</b><small>Android 8+, version 2.5, 0.4 MB</small></span></a><a class="dl pc" href="Rudra24Boost.exe" download><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.500" y="5" width="15" height="10.500" rx="1.500"/><path d="M2.500 19h19"/></svg><span><b>Laptop app download karein</b><small>Windows 10/11, version 2.0.0, 4.1 MB</small></span></a></div></div>
-<div class="stage"><canvas id="ring" width="1120" height="1120" aria-hidden="true"></canvas><div class="device"><img src="app-home.webp" width="390" height="844" alt="Rudra24 Boost ki home screen: RAM, cache aur storage ka haal"></div></div>
+<nav><div class="wrap"><a class="brand" href="#top"><svg viewBox="18 18 72 72" width="34" height="34" aria-hidden="true"><rect x="18" y="18" width="72" height="72" rx="20" fill="#f6e4db"/><g fill="none" stroke-width="5"><circle cx="54" cy="54" r="24" stroke="#e8cdbf"/><path d="M54 30A24 24 0 1 1 30 54" stroke="#b5532f" stroke-linecap="round"/></g><path fill="#b5532f" d="M52.5 68H51l1.500-10.500H47.250c-1.320 0-.5-1.120-.470-1.170C48.720 52.400 51.630 47.300 55.500 40.500H57l-1.500 10.500h5.270c.6 0 .930.290.6.990C55.450 62.330 52.500 68 52.500 68z"/></svg>Rudra24 Boost</a><a class="navl" href="#pc">PC app</a><a class="navl" href="#phone">Phone app</a><a class="navl" href="#install">Install</a><a class="pill" href="#get">Download</a></div><div id="bar"></div></nav>
+<main id="top">
+<div class="hero"><canvas id="dust" aria-hidden="true"></canvas>
+<div class="wrap"><h1><span>PC ho ya phone,</span><span>sab halka.</span></h1>
+<p>Memory, cache aur storage ki safai. Windows PC aur Android phone, dono ke liye.</p>
+<div class="downloads"><a class="dl pc" href="Rudra24Boost.exe" download><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.500" y="5" width="15" height="10.500" rx="1.500"/><path d="M2.500 19h19"/></svg><span><b>PC app download karein</b><small>Windows 10/11, version 2.0.0, 4.1 MB</small></span></a><a class="dl ph" href="Rudra24-Boost.apk" download><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.500h2"/></svg><span><b>Phone app download karein</b><small>Android 8+, version 2.5, 0.4 MB</small></span></a></div>
+<div class="stage" id="stage">
+<div id="tilt"><div class="win"><img class="screen" src="pc-home.webp" width="1600" height="1047" alt="Rudra24 Boost PC app ki Home screen: memory 62 percent aur Optimize button"></div></div>
+<div class="float f-notch" aria-hidden="true"><img src="pc-notch.webp" width="370" height="62" alt=""></div>
+<div class="float f-care" aria-hidden="true"><img src="pc-care.webp" width="590" height="225" alt=""></div>
+<div class="float f-phone"><div class="device"><img src="app-home.webp" width="780" height="1688" alt="Rudra24 Boost phone app ki home screen"></div></div>
+</div></div></div>
+
+<section class="wrap block center" id="pc">
+<h2 class="rv">PC ka poora dhyan, ek app mein</h2>
+<p class="rv">Kisi bhi naam par dabayein aur PC app ki asli screen dekhein.</p>
+<div class="tabs rv" role="tablist" id="tabs"></div>
+<button class="view rv" id="view" aria-label="Screen ko bada karke dekhein"></button>
+<p id="say" aria-live="polite"></p><p class="tap">Bada dekhne ke liye screen par tap karein.</p>
+</section>
+
+<section class="wrap block widgets">
+<div class="rv"><h2>Screen ke kone mein, raaste se door</h2><p>Chhoti window se ek click mein Optimize. Auto care widget aur upar wali patti memory ka haal dikhate rehte hain.</p></div>
+<div class="shelf rv" style="--w:.1s"><img class="a" src="pc-mini.webp" width="664" height="1064" loading="lazy" alt="PC app ki chhoti window"><img class="b" src="pc-care.webp" width="590" height="225" loading="lazy" alt="Auto care widget"><img class="c" src="pc-notch.webp" width="370" height="62" loading="lazy" alt="Screen ke upar memory dikhane wali patti"></div>
+</section>
+
+<section class="wrap block">
+<div class="demo rv"><h2>Safai hoti kaisi hai?</h2><p>Button dabayein aur dekhein. Yeh sirf ek demo hai, aapke device par kuch nahi hota.</p>
+<div class="ringbox"><canvas id="ring" width="860" height="860" aria-hidden="true"></canvas><div aria-live="polite"><span id="gb">4.8 GB</span><span id="gbl">faltu samaan (sample)</span></div></div>
+<button class="go" id="go">Demo safai chalayein</button>
+<div class="legend"><span style="--c:#6F9FD8">Browser cache</span><span style="--c:#E0B548">Temporary files</span><span style="--c:#8B78D6">Purani reports</span></div></div>
+</section>
+
+<section class="wrap block center" id="phone">
+<h2 class="rv">Aur phone ke liye bhi</h2>
+<p class="rv">RAM, cache aur storage, har ek ka alag section.</p>
+<div class="phones">
+<figure class="rv" style="--c:var(--green)"><div class="device"><img src="app-home.webp" width="780" height="1688" loading="lazy" alt="Phone app Home"></div><figcaption>Home<small>Teeno ka haal ek saath</small></figcaption></figure>
+<figure class="rv" style="--c:var(--violet);--w:.08s"><div class="device"><img src="app-ram.webp" width="780" height="1688" loading="lazy" alt="Phone app RAM screen"></div><figcaption>RAM<small>Kya jagah gher raha hai</small></figcaption></figure>
+<figure class="rv" style="--c:var(--blue);--w:.16s"><div class="device"><img src="app-cache.webp" width="780" height="1688" loading="lazy" alt="Phone app Cache screen"></div><figcaption>Cache<small>Har tarah ki cache ek list mein</small></figcaption></figure>
+<figure class="rv" style="--c:var(--rose);--w:.24s"><div class="device"><img src="app-storage.webp" width="780" height="1688" loading="lazy" alt="Phone app Storage screen"></div><figcaption>Storage<small>Sabse badi files upar</small></figcaption></figure>
 </div>
-<section class="feat ram"><div class="wrap row"><div class="copy"><h2>RAM kisne bhar rakhi hai, saaf dikhta hai</h2><p>Khuli apps, Android system aur file cache, sab alag rang mein.</p><ul><li>Ek button se RAM safai</li><li>Aap chunte hain ki kya saaf karna hai</li></ul></div><div class="device"><img src="app-ram.webp" width="390" height="844" alt="RAM screen: memory ka hissa rang ke hisaab se aur Clean RAM button" loading="lazy"></div></div></section>
-<section class="feat cache"><div class="wrap row"><div class="copy"><h2>Har tarah ki cache ek list mein</h2><p>Har cache ke saath likha hai ki woh kya hai aur saaf hogi ya nahi.</p><ul><li>Photo previews, temp aur log files</li><li>Apps ke andar ki poori cache ke liye Full power ki ijazat chahiye</li></ul></div><div class="device"><img src="app-cache.webp" width="390" height="844" alt="Cache screen: har tarah ki cache ki list" loading="lazy"></div></div></section>
-<section class="feat store"><div class="wrap row"><div class="copy"><h2>Jagah kahan gayi, ek nazar mein</h2><p>Apps, video, photos aur WhatsApp kitni jagah le rahe hain.</p><ul><li>Sabse badi files upar</li><li>Kaunsi file hatani hai, aap chunte hain</li></ul></div><div class="device"><img src="app-storage.webp" width="390" height="844" alt="Storage screen: jagah ka naksha aur sabse badi files" loading="lazy"></div></div></section>
-<p class="note">Screens phone app ke preview se hain. Numbers sample hain.</p>
-<div class="wrap install">
-<section class="card"><h3>Phone mein install</h3><ol><li>"Phone app download karein" dabayein.</li><li>Download hui file kholein.</li><li>Phone poochhe to apne browser ko "Install unknown apps" ki ijazat dein.</li><li>Install dabayein. Purana version hoga to uske upar update ho jayega.</li></ol></section>
-<section class="card"><h3>Laptop mein chalayein</h3><ol><li>"Laptop app download karein" dabayein.</li><li>Download hui file par double-click karein. Alag se install nahi karna (64-bit Windows chahiye).</li><li>File signed nahi hai, isliye Windows neeli chetavni dikha sakta hai. "More info" aur phir "Run anyway" dabayein.</li></ol></section>
-</div>
-<div class="wrap again"><h2>Abhi download karein</h2><div class="downloads"><a class="dl ph" href="Rudra24-Boost.apk" download><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.500h2"/></svg><span><b>Phone app download karein</b><small>Android 8+, version 2.5, 0.4 MB</small></span></a><a class="dl pc" href="Rudra24Boost.exe" download><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.500" y="5" width="15" height="10.500" rx="1.500"/><path d="M2.500 19h19"/></svg><span><b>Laptop app download karein</b><small>Windows 10/11, version 2.0.0, 4.1 MB</small></span></a></div></div>
+<p style="font-size:13px">Saari screens asli app ki hain. Unme dikhne wale numbers sample hain. Phone par kuch kaam Full power ki ijazat ke baad hi poore hote hain.</p>
+</section>
+
+<section class="wrap block safe"><h2 class="rv">Aapka samaan, aapka hi</h2><p class="rv">Safai mein in cheezon ko haath nahi lagaya jaata.</p><div class="chips" id="chips"></div></section>
+
+<section class="wrap block install" id="install">
+<div class="card rv"><h3>PC mein chalayein</h3><ol><li>"PC app download karein" dabayein.</li><li>Download hui file par double-click karein. Alag se install nahi karna (64-bit Windows chahiye).</li><li>File signed nahi hai, isliye Windows neeli chetavni dikha sakta hai. "More info" aur phir "Run anyway" dabayein.</li></ol></div>
+<div class="card rv" style="--w:.1s"><h3>Phone mein install</h3><ol><li>"Phone app download karein" dabayein.</li><li>Download hui file kholein.</li><li>Phone poochhe to apne browser ko "Install unknown apps" ki ijazat dein.</li><li>Install dabayein. Purana version hoga to uske upar update ho jayega.</li></ol></div>
+</section>
+
+<section class="wrap block last" id="get"><h2 class="rv">Abhi download karein</h2><div class="downloads"><a class="dl pc" href="Rudra24Boost.exe" download><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.500" y="5" width="15" height="10.500" rx="1.500"/><path d="M2.500 19h19"/></svg><span><b>PC app download karein</b><small>Windows 10/11, version 2.0.0, 4.1 MB</small></span></a><a class="dl ph" href="Rudra24-Boost.apk" download><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.500h2"/></svg><span><b>Phone app download karein</b><small>Android 8+, version 2.5, 0.4 MB</small></span></a></div></section>
 </main>
 <footer class="wrap"><details><summary>File ki jaanch ke liye SHA-256</summary>APK: 293b1e3d998de0fc71ba0d0002c1e310264275e9bd65091cbb56d2ce56c496a1<br>EXE: 8e80b5f6c5d9e5b098bd43269d5f400860b6151e7965faeea744d98e211dce35</details></footer>
+<dialog id="zoom" aria-label="Badi screen"><div class="pan"><img alt=""></div><button>Band karein</button></dialog>
 <script>
-if(/Windows/.test(navigator.userAgent)){document.body.className='windows';document.querySelectorAll('.dl.pc').forEach(function(a){a.classList.add('first');a.parentNode.prepend(a)})}
-(function(){var c=document.getElementById('ring'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches,on=true,g=[],i;
-for(i=0;i<520;i++){var a=i*2.39996,r=360+((i*53)%170);g.push([a,r,4+((i*7)%9),i%3?'#86BCA2':'#E3BE5B',.00004+((i*13)%10)*.000006])}
-function draw(t){x.clearRect(0,0,1120,1120);for(var k=0;k<g.length;k++){var p=g[k],a=p[0]+t*p[4];x.globalAlpha=.75-(p[1]-360)/320;x.fillStyle=p[3];x.beginPath();x.arc(560+Math.cos(a)*p[1],560+Math.sin(a)*p[1],p[2],0,6.2832);x.fill()}}
-function loop(t){if(on)draw(t);requestAnimationFrame(loop)}
-if(still)draw(0);else{new IntersectionObserver(function(e){on=e[0].isIntersecting}).observe(c);requestAnimationFrame(loop)}})();
+(function(){
+var doc=document,$=function(s){return doc.querySelector(s)},$$=function(s){return doc.querySelectorAll(s)};
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches,TAU=Math.PI*2;
+if(/Android/.test(navigator.userAgent)){doc.body.className='android';$$('.dl.ph').forEach(function(a){a.parentNode.prepend(a)})}
+/* run a draw loop only while its element is on screen */
+function loop(el,draw){var on=false;new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!on){on=true;requestAnimationFrame(f)}on=v}).observe(el);function f(t){if(!on)return;draw(t);requestAnimationFrame(f)}}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+$$('.rv').forEach(function(el){io.observe(el)});
+/* page progress and hero tilt */
+var tilt=$('#tilt'),bar=$('#bar'),tick=false;
+function scrolled(){tick=false;var y=scrollY,max=doc.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(max>0?y/max:0)+')';
+ if(!still){var r=tilt.parentNode.getBoundingClientRect(),p=Math.min(1,Math.max(0,(r.top-innerHeight*.12)/(innerHeight*.75)));tilt.style.transform='rotateX('+(p*16)+'deg) scale('+(1-p*.05)+')'}}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(scrolled)}},{passive:true});scrolled();
+if(!still&&matchMedia('(pointer:fine)').matches)addEventListener('pointermove',function(e){var s=$('#stage');s.style.setProperty('--mx',(e.clientX/innerWidth-.5).toFixed(3));s.style.setProperty('--my',(e.clientY/innerHeight-.5).toFixed(3))},{passive:true});
+/* hero: scattered specks get swept into orbit */
+(function(){var c=$('#dust'),x=c.getContext('2d'),W,H,P=[],t0=null,cols=['#8FC0A8','#E4BE5E','#9DBBE4','#D98E72','#B3A6E3'];
+function size(){var d=Math.min(2,devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+ var n=W<700?220:520;P=[];for(var i=0;i<n;i++)P.push({sx:Math.random()*W,sy:Math.random()*H,a:i*2.39996,k:Math.random(),r:1.2+Math.random()*3.4,c:cols[i%5]});draw(t0===null?0:t0+9000)}
+function draw(t){if(t0===null&&t)t0=t;var e=still?1:Math.min(1,(t-(t0||t))/2600);e=1-Math.pow(1-e,3);x.clearRect(0,0,W,H);
+ var st=$('#stage'),cx=W/2,cy=st.offsetTop+st.offsetHeight*.56,R=Math.min(W*.5,560);
+ for(var i=0;i<P.length;i++){var p=P[i],a=p.a+t*(.000035+p.k*.00005),rr=R*(.86+p.k*.42),ox=cx+Math.cos(a)*rr,oy=cy+Math.sin(a)*rr*.48;
+  x.globalAlpha=.25+(1-p.k)*.55;x.fillStyle=p.c;x.beginPath();x.arc(p.sx+(ox-p.sx)*e,p.sy+(oy-p.sy)*e,p.r,0,TAU);x.fill()}}
+size();var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;size()}});if(!still)loop(c,draw);else addEventListener('load',size)})();
+/* PC screens */
+(function(){var S=[['home','Home','#A8492A','Memory, CPU aur C: drive ka haal. Optimize se memory, cache aur temporary files ek saath.'],
+['scan','Cleanup','#1F6B4C','Pehle scan, phir aap chunte hain kya hatana hai. Browser ke password aur history bache rehte hain.'],
+['storage','Storage','#2C5F8A','Folder ka naksha, 100 MB se badi files aur do baar rakhi files ek scan mein.'],
+['speed','Speed','#94405A','Kaam ki Windows settings ek jagah. Har badlaav wapas kiya ja sakta hai.'],
+['cooling','Cooling','#35708A','Cool, Balanced ya Fast: garmi aur raftaar aapke haath mein.'],
+['insights','Insights','#4F3FA0','App aapke istemaal se seekhti hai, aur yeh sab aapke PC par hi rehta hai.']];
+var tabs=$('#tabs'),view=$('#view'),say=$('#say'),cur=0,timer=0,manual=still,seen=false;
+S.forEach(function(s,i){var b=doc.createElement('button');b.setAttribute('role','tab');b.style.setProperty('--c',s[2]);b.innerHTML=s[1]+'<i></i>';b.onclick=function(){manual=true;show(i,true)};tabs.appendChild(b);
+ var m=new Image();m.width=1600;m.height=1047;m.loading='lazy';m.src='pc-'+s[0]+'.webp';m.alt='PC app ki '+s[1]+' screen';view.appendChild(m)});
+function show(i,scroll){cur=i;clearTimeout(timer);[].forEach.call(tabs.children,function(b,k){b.setAttribute('aria-selected',k===i);b.classList.remove('run');if(k===i&&!manual&&seen){void b.offsetWidth;b.classList.add('run')}});
+ [].forEach.call(view.children,function(m,k){m.classList.toggle('on',k===i)});say.textContent=S[i][3];
+ var b=tabs.children[i];tabs.scrollTo({left:b.offsetLeft-(tabs.clientWidth-b.offsetWidth)/2,behavior:'smooth'});
+ if(!manual&&seen)timer=setTimeout(function(){show((i+1)%S.length)},5000)}
+show(0);new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v!==seen){seen=v;if(v)show(cur);else clearTimeout(timer)}},{threshold:.4}).observe(view);
+var z=$('#zoom');view.onclick=function(){manual=true;clearTimeout(timer);z.querySelector('img').src='pc-'+S[cur][0]+'.webp';z.showModal()};z.querySelector('button').onclick=function(){z.close()}})();
+/* demo cleanup */
+(function(){var c=$('#ring'),x=c.getContext('2d'),gb=$('#gb'),gbl=$('#gbl'),btn=$('#go'),start=0,done=false,now=0,cols=['#6F9FD8','#E0B548','#8B78D6'],ring=[],junk=[],i;
+for(i=0;i<300;i++){var a=i*2.39996,r=190+Math.sqrt((i+.5)/300)*120;ring.push([Math.cos(a)*r,Math.sin(a)*r,9-(r-190)/24,(Math.atan2(Math.sin(a),Math.cos(a))+Math.PI/2+TAU)%TAU/TAU])}
+for(i=0;i<110;i++){var b=i*2.39996+1,q=240+((i*71)%175);junk.push([Math.cos(b)*q,Math.sin(b)*q,7+(i*5)%9,cols[i%3],(i%55)/55])}
+function draw(t){now=t;var e=start?Math.min(1,(t-start)/2800):0;if(done)e=1;x.clearRect(0,0,860,860);
+ for(var i=0;i<300;i++){var p=ring[i],g=e*1.25>p[3]+.05,br=1+(still?0:Math.sin(t*.002+i*.21)*.14);x.globalAlpha=1;x.fillStyle=g?'#5FA483':'#D3C8B8';x.beginPath();x.arc(430+p[0],430+p[1],p[2]*br*(g?1.08:1),0,TAU);x.fill()}
+ for(i=0;i<110;i++){var j=junk[i],u=Math.min(1,Math.max(0,(e-j[4]*.55)/.45)),k=1-u*u*u,an=u*2.2,fl=still?0:Math.sin(t*.0016+i)*7*(1-u),cs=Math.cos(an),sn=Math.sin(an);
+  if(u>=1)continue;x.globalAlpha=.92*(1-u*.6);x.fillStyle=j[3];x.beginPath();x.arc(430+(j[0]*cs-j[1]*sn)*k+fl,430+(j[0]*sn+j[1]*cs)*k+fl,j[2]*(1-u*.7),0,TAU);x.fill()}
+ x.globalAlpha=1;if(start&&!done){gb.textContent=(4.8*(1-Math.pow(1-e,2))).toFixed(1)+' GB';gbl.textContent='saaf ho raha hai';if(e>=1)finish()}}
+function finish(){done=true;gb.textContent='4.8 GB';gbl.textContent='jagah khaali (sample)';btn.textContent='Dobara dekhein';btn.disabled=false}
+btn.onclick=function(){if(done){done=false;start=0;gb.textContent='4.8 GB';gbl.textContent='faltu samaan (sample)';btn.textContent='Demo safai chalayein';draw(now);return}
+ if(still){finish();draw(0);return}btn.disabled=true;start=performance.now()};
+draw(0);if(!still)loop(c,draw)})();
+var lock='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>';
+['Passwords','Sign-ins','History','Bookmarks','Chats','Documents','Photos','Khula hua kaam'].forEach(function(n,i){var s=doc.createElement('span');s.className='rv';s.style.setProperty('--w',(i*.06)+'s');s.innerHTML=lock+n;$('#chips').appendChild(s);io.observe(s)});
+})();
 </script>
 </body></html>
