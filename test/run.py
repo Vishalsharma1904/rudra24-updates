@@ -45,7 +45,7 @@ def button():
         sh('input keyevent 4'); time.sleep(2); say('top after back',top())
         if 'boost' not in top(): launch(); say('reopened by hand')
     time.sleep(2); shot('running')
-    if api<31: time.sleep(6); shot('confirm'); say('confirm',tap('Update|Install'))
+    if api<31: time.sleep(4); shot('button-back'); say('again',tap('Update now')); time.sleep(8); shot('confirm'); say('confirm',tap('Install'))
     say('28 after s',wait(28,90)); time.sleep(6); shot('after'); say('version',ver(),'top',top()); say('note',re.findall(r'android.title=\S+ \(([^)]*)\)',sh('dumpsys notification --noredact'))[:3])
 def second(): # permission is there already: a single tap
     subprocess.run(['adb','uninstall',P],capture_output=True); say(inst('test/t27.apk')); sh(f'appops set {P} REQUEST_INSTALL_PACKAGES allow'); sh(f'pm grant {P} android.permission.POST_NOTIFICATIONS'); launch(); time.sleep(25)
