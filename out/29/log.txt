@@ -1,0 +1,74 @@
+api 29 10
+
+## upgrade 2.5 > 2.6 > 2.7
+r25 Success
+ version 25 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+r26 Success
+ version 26 top com.google.android.apps.nexuslauncher/.NexusLauncherActivity alive True
+r27 Success
+ version 27 top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+crashes []
+died ['12-27 14:25:51.580  1963  1991 I am_kill : [0,4665,com.rudra24.boost2,0,stop com.rudra24.boost2]', '12-27 14:25:53.743  1963  2003 I am_kill : [0,6678,com.rudra24.boost2,0,stop com.rudra24.boost2]', '12-27 14:26:23.001  1963  1991 I am_kill : [0,6760,com.rudra24.boost2,935,stop com.rudra24.boost2]']
+
+## button, permission not given yet
+Success
+texts []
+tap Update
+tap Update now
+top com.android.settings/.Settings$ManageAppExternalSourcesActivity
+switch Allow from this source
+appop REQUEST_INSTALL_PACKAGES: allow alive True
+top after back com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity
+reopened by hand
+confirm None
+28 after s None
+version 27 top com.rudra24.boost2/com.rudra24.boost.MainActivity
+note ['USB debugging connected', 'Charging this device via USB']
+crashes []
+died ['12-27 14:26:53.413  1963  1991 I am_kill : [0,6967,com.rudra24.boost2,0,stop com.rudra24.boost2]']
+
+## button, permission given
+Success
+tap Update
+tap Update now
+confirm Install
+28 after s 2
+top com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+note ['USB debugging connected', 'Charging this device via USB']
+texts []
+crashes []
+died ['12-27 14:29:52.890  1963  1991 I am_kill : [0,7345,com.rudra24.boost2,0,stop com.rudra24.boost2]', '12-27 14:30:40.721  1963  1991 I am_kill : [0,8114,com.rudra24.boost2,0,stop com.rudra24.boost2]']
+
+## by itself after leaving
+Success
+28 after s None
+job kept True
+crashes []
+died ['12-27 14:30:59.710  1963  1991 I am_kill : [0,8488,com.rudra24.boost2,0,stop com.rudra24.boost2]']
+
+## scheduled check
+Success
+Running job [FORCED]
+version 27
+note ['Update 2.8.0 is ready', 'USB debugging connected', 'Charging this device via USB']
+tap Update 2.8.0 is ready
+top com.android.settings/.Settings$ManageAppExternalSourcesActivity
+Success
+before 27 alive False
+Running job [FORCED]
+by job alone, 28 after s None
+crashes []
+died ['12-27 14:32:32.344  1963  1991 I am_kill : [0,8785,com.rudra24.boost2,700,stop com.rudra24.boost2]', '12-27 14:32:46.056  1963  3039 I am_kill : [0,9171,com.rudra24.boost2,700,kill background]', '12-27 14:33:10.463  1963  1991 I am_kill : [0,9320,com.rudra24.boost2,900,stop com.rudra24.boost2]', '12-27 14:33:28.123  1963  2105 I am_kill : [0,9498,com.rudra24.boost2,700,kill background]']
+
+## from the notification
+Success
+tap Update 2.8.0 is ready
+switch Allow from this source
+sheet ['Rudra24 Boost', 'Do you want to install an update to this existing application? Your existing data will not be lost.', 'Cancel', 'Install']
+confirm Install
+28 after s 2
+note ['Updated to 2.8.0', 'USB debugging connected', 'Charging this device via USB']
+note after opening ['USB debugging connected', 'Charging this device via USB']
+console ['ot used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.", source: file:///android_asset/web/index.html (0)', 'ot used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.", source: file:///android_asset/web/index.html (0)', 'ot used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.", source: file:///android_asset/web/index.html (0)', 'ot used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.", source: file:///android_asset/web/index.html (0)', ' not used within a few seconds from the window\'s load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source:  (0)', ' not used within a few seconds from the window\'s load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source:  (0)', ' not used within a few seconds from the window\'s load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source:  (0)', ' not used within a few seconds from the window\'s load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source:  (0)']
+crashes []
+died ['12-27 14:34:29.877  1963  1991 I am_kill : [0,9653,com.rudra24.boost2,905,stop com.rudra24.boost2]', '12-27 14:34:47.268  1963  3559 I am_kill : [0,9859,com.rudra24.boost2,700,kill background]', '12-27 14:35:17.878  1963  1991 I am_kill : [0,10005,com.rudra24.boost2,101,stop com.rudra24.boost2]']
