@@ -1,16 +1,16 @@
-Defender signatures 1.469.7.0  updated 12/28/2026 09:28:53
+Defender signatures 1.469.7.0
 
 
-==== boost-2.4.exe  sha256=72c7a609c9966d5e44341e29f5a6c609d7199d01dfd325f65be04c9b15681eb8
+==== boost-2.5.1.exe
 
   try 1 : CLEAN
 
   try 2 : CLEAN
 
 
-==== boost-2.5.1.exe  sha256=3b0fc44754e9997e51a1eb8faa1ed94235e85dbaf879baf7d96594dcc5b649be
+==== boost-2.5.1-noupdate.exe
 
-  try 1 : FLAGGED (Threat                  : Trojan:Win32/Wacatac.C!ml)
+  try 1 : CLEAN
 
-  try 2 : FLAGGED (Threat                  : Trojan:Win32/Wacatac.C!ml)
+  try 2 : CLEAN
 
