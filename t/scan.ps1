@@ -1,9 +1,7 @@
-$ErrorActionPreference='Continue'; $o="$PWD\out"; mkdir $o -Force|Out-Null; $log="$o\scan.txt"; function L($s){ $s|Out-String -Width 300|Tee-Object -Append $log }
-# turn cloud protection on, exactly what makes an !ml / cloud detection fire
-Set-MpPreference -MAPSReporting Advanced -SubmitSamplesConsent SendAllSamples -DisableRemovableDriveScanning $true -EA 0
+$ErrorActionPreference='Continue'; $o="$PWD\out"; mkdir $o -Force|Out-Null; $log="$o\live.txt"; function L($s){ $s|Out-String -Width 300|Tee-Object -Append $log }
+Set-MpPreference -MAPSReporting Advanced -SubmitSamplesConsent SendAllSamples -EA 0
 & "$env:ProgramFiles\Windows Defender\MpCmdRun.exe" -SignatureUpdate 2>&1 | Out-Null
-$s=Get-MpComputerStatus; L ("Defender engine "+$s.AMEngineVersion+"  AV signatures "+$s.AntivirusSignatureVersion+"  updated "+$s.AntivirusSignatureLastUpdated+"  cloud "+$s.AMRunningMode)
-foreach($f in 'boost-2.4.exe','boost-2.5.1.exe'){ $p="$PWD\t\$f"; L ("`n==== "+$f+"  sha256="+((Get-FileHash $p).Hash.ToLower())+"  bytes="+(gi $p).Length)
-  $r=& "$env:ProgramFiles\Windows Defender\MpCmdRun.exe" -Scan -ScanType 3 -File $p -DisableRemediation 2>&1; L ("MpCmdRun exit "+$LASTEXITCODE); L ($r -join "`n") }
-L "`n==== threats recorded"; L (Get-MpThreatDetection -EA 0 | sort InitialDetectionTime -desc | select -First 6 InitialDetectionTime,@{n='threat';e={($_.ThreatID)}},@{n='file';e={$_.Resources -join ';'}} | Format-List | Out-String -Width 300)
-L (Get-MpThreat -EA 0 | select -First 6 ThreatName,SeverityID | Format-Table -A | Out-String -Width 200)
+$s=Get-MpComputerStatus; L ("Defender signatures "+$s.AntivirusSignatureVersion+"  updated "+$s.AntivirusSignatureLastUpdated)
+$f="D:\Rudra24Boost.exe"; try{ Invoke-WebRequest "https://rudra24-boost.vercel.app/Rudra24Boost.exe" -OutFile $f -UseBasicParsing; L ("downloaded from live site: ver "+(gi $f).VersionInfo.FileVersion+"  sha256 "+((Get-FileHash $f).Hash.ToLower())+"  bytes "+(gi $f).Length) }catch{ L ("download error: "+$_.Exception.Message) }
+$r=& "$env:ProgramFiles\Windows Defender\MpCmdRun.exe" -Scan -ScanType 3 -File $f -DisableRemediation 2>&1; L ("`nMpCmdRun exit "+$LASTEXITCODE); L ($r -join "`n")
+L ("quarantined now: "+((Get-MpThreat -EA 0 | measure).Count))
