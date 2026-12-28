@@ -1,8 +1,0 @@
-
-Name
-----
-Music app
-Notes app
-Photo editor
-
-
