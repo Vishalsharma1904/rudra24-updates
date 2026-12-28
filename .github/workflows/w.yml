@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        run: "./t/win.ps1; ./t/up.ps1"
+        run: ./t/pic.ps1
       - if: always()
         shell: bash
         run: |
