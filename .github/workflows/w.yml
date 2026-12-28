@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        run: "./t/auto.ps1; ./t/win.ps1"
+        run: ./t/live.ps1
       - if: always()
         shell: bash
         run: |
