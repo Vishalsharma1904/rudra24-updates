@@ -1,0 +1,13 @@
+Defender signatures 1.469.17.0  engine 1.1.26110.12  time 2026-12-29T07:09:38.6171396+00:00
+
+
+==== 5 trials each ====
+
+a_base24.exe             CLEAN 5/5   FLAGGED 0/5   
+
+b_mergedempty.exe        CLEAN 5/5   FLAGGED 0/5   
+
+c_notch_noupdate.exe     CLEAN 5/5   FLAGGED 0/5   
+
+d_full251.exe            CLEAN 5/5   FLAGGED 0/5   
+
