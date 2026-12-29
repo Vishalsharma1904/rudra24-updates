@@ -4,7 +4,7 @@ permissions: { contents: write }
 jobs:
   t:
     runs-on: windows-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
@@ -13,5 +13,5 @@ jobs:
         shell: bash
         run: |
           git config user.name test; git config user.email test@users.noreply.github.com
-          git add -A out; git commit -qm "scan results" || exit 0
+          git add -A out; git commit -qm "trial results" || exit 0
           git pull -q --rebase origin pcw-test && git push -q origin HEAD:pcw-test
