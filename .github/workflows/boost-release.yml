@@ -1,0 +1,100 @@
+# Rudra24 Boost: signs an update with keys nobody can read back, and publishes it to the boost branch (Vercel shows that branch).
+# Runs only on a push to the branch boost-release of this repository. There is no pull_request trigger, so a fork never gets here.
+# The keys live in the environment "boost-signing": only this branch may use it, and only after the owner presses Approve.
+name: boost-release
+on:
+  push:
+    branches: [boost-release]
+    paths: [boost/request.json, boost/release.py, boost/test_release.py, .github/workflows/boost-release.yml]
+permissions: {}
+defaults: { run: { shell: bash } }
+
+jobs:
+  dry-run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions: { contents: read }
+    outputs: { mode: "${{ steps.m.outputs.mode }}" }
+    steps:
+      - &code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { path: r, persist-credentials: false }
+      - id: m
+        run: |
+          mode=$(jq -r .mode r/boost/request.json)
+          [[ $mode =~ ^(dry-run|key-check|release|halt)$ ]] || { echo "REFUSED: unknown mode"; exit 1; }
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+      - &live
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: boost, path: live, persist-credentials: false }
+      - name: Whole release with throwaway keys, on this machine only
+        if: steps.m.outputs.mode != 'halt'
+        run: BOOST_TREE=$PWD/live python3 r/boost/test_release.py
+
+  check:
+    needs: dry-run
+    if: needs.dry-run.outputs.mode == 'release'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions: { contents: read }
+    steps:
+      - *code
+      - *live
+      - run: python3 r/boost/release.py check live
+      - name: What waits for approval
+        run: |
+          { echo '### Boost update waiting for your Approve'
+            jq -r '(.phone // empty | "- Phone \(.version) (code \(.versionCode)), sha256 `\(.sha256[0:16])`"), (.laptop // empty | "- Laptop \(.version), sha256 `\(.sha256[0:16])`")' r/boost/request.json
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  key-check:
+    needs: dry-run
+    if: needs.dry-run.outputs.mode == 'key-check'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: boost-signing
+    permissions: { contents: read }
+    steps:
+      - *code
+      - env: { BOOST_KEYS: "${{ secrets.BOOST_KEYS }}" }
+        run: python3 r/boost/release.py key-check
+
+  sign: # has the keys, cannot write to the repository
+    needs: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: boost-signing
+    permissions: { contents: read }
+    steps:
+      - *code
+      - env: { BOOST_KEYS: "${{ secrets.BOOST_KEYS }}" }
+        run: python3 r/boost/release.py sign signed
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: signed, path: signed, if-no-files-found: error, retention-days: 1 }
+
+  publish: # can write to the repository, has no keys
+    needs: sign
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions: { contents: write }
+    concurrency: { group: boost-publish }
+    steps:
+      - *code
+      - &branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: boost, path: live, fetch-depth: 0, filter: "blob:none" }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: signed, path: signed }
+      - run: python3 r/boost/release.py publish live signed
+
+  halt: # takes a bad release back; needs no keys, so it does not wait for approval
+    needs: dry-run
+    if: needs.dry-run.outputs.mode == 'halt'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions: { contents: write }
+    concurrency: { group: boost-publish }
+    steps:
+      - *code
+      - *branch
+      - run: python3 r/boost/release.py halt live
