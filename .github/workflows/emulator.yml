@@ -5,7 +5,7 @@ permissions: {}
 jobs:
   t:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 40
     permissions: { contents: write }
     strategy: { fail-fast: false, matrix: { api: [30, 33, 35] } }
     steps:

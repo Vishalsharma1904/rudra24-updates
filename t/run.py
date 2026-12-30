@@ -5,7 +5,7 @@ def adb(*a,t=90):
     except subprocess.TimeoutExpired: return 'TIMEOUT'
 sh=lambda c,t=90: adb('shell',c,t=t)
 def say(*a): s=' '.join(map(str,a)); print(s,flush=True); log.write(s+'\n'); log.flush()
-n=[0]
+n=[0]; H=2280
 def shot(name):
     n[0]+=1; open(f'{O}/{n[0]:02d}-{name}.png','wb').write(subprocess.run(['adb','exec-out','screencap','-p'],capture_output=True).stdout)
 def ver(): m=re.search(r'versionCode=(\d+)',sh(f'dumpsys package {P}')); return int(m[1]) if m else 0
@@ -18,7 +18,7 @@ def nodes():
 def tap(rx,tries=6): # the lowest match: the tab bar, not a row of the same name
     for _ in range(tries):
         for t,a,b,c,d in sorted(nodes(),key=lambda x:-x[4]):
-            if re.fullmatch(rx,t or '',re.I) and c>a and d>b: sh(f'input tap {(a+c)//2} {(b+d)//2}'); return t
+            if re.fullmatch(rx,t or '',re.I) and c>a and d>b and b<H-60 and d>120: sh(f'input tap {(a+c)//2} {(b+d)//2}'); return t
         time.sleep(2)
 def wait(code,secs):
     t=time.time()
@@ -48,11 +48,15 @@ def see(name,path,want): # tap through to a screen and look for what must stand 
         if not tap(x,4): shot('fail-'+name); return say('FAIL',name,': cannot find',x,[t for t,*_ in nodes() if t][:20])
         time.sleep(6)
     ts=[t for t,*_ in nodes() if t]; shot(name); say('PASS' if any(re.search(want,t) for t in ts) else 'FAIL',name,ts[:40])
-def screens():
-    fresh('new.apk'); sh(f'appops set {P} GET_USAGE_STATS allow'); launch(); time.sleep(22)
-    see('more',['More'],'App sleep'); see('app-sleep',['More','App sleep.*'],'full power|Android 11'); see('battery',['More','Battery.*'],'drain|charge|Battery'); see('cache',['Cache'],'cache|Cache'); see('ram',['RAM'],'RAM'); see('storage',['Storage'],'free|khaali|Largest|Scan')
-    sh(f'am force-stop {P}'); launch(); time.sleep(14); see('full-power',['See which app holds RAM.*'],'full power|Pair|Developer|Wi-Fi'); sh('input keyevent 4')
-    sh(f'am force-stop {P}'); launch(); time.sleep(14); see('clean',['Clean'],'.'); time.sleep(20); shot('clean-later'); say([t for t,*_ in nodes() if t][:25])
+def screens(): # every page from a fresh start, so that no sheet is left open from the page before
+    fresh('new.apk'); sh(f'appops set {P} GET_USAGE_STATS allow'); launch(); time.sleep(22); shot('home')
+    def one(name,path,want):
+        sh(f'am force-stop {P}'); launch(); time.sleep(12); see(name,path,want)
+        sh('input swipe 540 1700 540 600 500'); time.sleep(3); shot(name+'-lower')
+    one('ram',['RAM'],'RAM clean'); one('cache',['Cache'],'Every cache'); one('storage',['Storage'],'Find and clear junk'); one('full-power',['See which app holds RAM.*'],'Turn on full power|.*3 steps.*|.*Wireless debugging.*')
+    M=lambda t: ['More','.*'+t+'.*']
+    for name,t,want in [('clean-page','Junk files, dup','.*(Clean|junk|Scan).*'),('security','Harmful apps','.*(Security|harm|Scan).*'),('internet','Speed, delay','.*(Internet|speed|DNS).*'),('app-sleep','Unused apps stop','App sleep needs full power, once|.*Android 11.*'),('boost','Speed tools','.*Boost.*'),('game','Quiet, ready','.*Game.*'),('apps','Size, cache, last','.*(Apps|uninstall).*'),('battery','Health, charge','Health'),('mind','What it learned|What I learned|learned','.*'),('history','Every clean|each clean|what and how much','.*All cleans.*'),('settings','widget, sound|live status, widget|Auto','.*(Settings|Language|Haptic).*')]: one(name,M('(?:'+t+')'),want)
+    sh(f'am force-stop {P}'); launch(); time.sleep(12); see('clean',['Clean'],'.*deep clean.*|.*Cleaned.*|.*freed.*'); time.sleep(20); shot('clean-later'); say([t for t,*_ in nodes() if t][:25])
 def ask(code): # Android 11 and older: one tap by the user
     t=tap('Update',4); say('tap',t); time.sleep(3); shot('update-page'); say('tap',tap('Update now|Install.*',4)); time.sleep(10); shot('confirm'); say('confirm',tap('Update|Install')); say(code,'after',wait(code,60)); shot('after')
 def self_(src,f,code):
