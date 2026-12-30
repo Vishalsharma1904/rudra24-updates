@@ -1,0 +1,21 @@
+api 35 15 Current WebView Update Service state
+  Current WebView package (name, version): (com.google.android.webview, 124.0.6367.219)
+
+## 2.7, then 3.0 over it
+old.apk All files should be loaded. Notifying the device.
+om.rudra24.boost.MainActivity } Status: ok LaunchState: COLD Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 2859 WaitTime: 2861 Complete
+new All files should be loaded. Notifying the device. version 31
+om.rudra24.boost.MainActivity } Status: ok LaunchState: WARM Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 2161 WaitTime: 2183 Complete
+top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+first install kept ['lastUpdateTime=2026-12-30 07:14:08', 'firstInstallTime=2026-12-30 07:13:40']
+jobs [('3301', 'com.rudra24.boost.fp.SleepJob'), ('4401', 'com.rudra24.boost.fp.UpdJob')]
+texts []
+ost2"
+data="7"
+arg="--pct-syskeys" mCurArgData="null" mNextArg=5 argwas="--pct-syskeys" nextarg="0"
+data="0"
+arg="--throttle" mCurArgData="null" mNextArg=7 argwas="--throttle" nextarg="120"
+data="120"
+current task has been brought to the front Status: ok LaunchState: UNKNOWN (0) Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity WaitTime: 79 Complete
+crash: []
+js errors: ['12-30 07:14:13.467  4236  4236 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.setLang is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:14.030  4236  4236 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:39.757  4236  4236 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:40.180  4236  4236 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:41.296  4236  4236 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:50.704  4236  4236 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:51.106  4236  4236 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:54.245  4236  4236 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)']
