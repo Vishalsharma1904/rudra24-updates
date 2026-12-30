@@ -50,7 +50,7 @@ def see(name,path,want): # tap through to a screen and look for what must stand 
     ts=[t for t,*_ in nodes() if t]; shot(name); say('PASS' if any(re.search(want,t) for t in ts) else 'FAIL',name,ts[:40])
 def screens():
     fresh('new.apk'); sh(f'appops set {P} GET_USAGE_STATS allow'); launch(); time.sleep(22)
-    see('more',['More'],'App sleep'); see('app-sleep',['More','App sleep'],'full power|Android 11'); see('battery',['More','Battery.*'],'drain|charge|Battery'); see('cache',['Cache'],'cache|Cache'); see('ram',['RAM'],'RAM'); see('storage',['Storage'],'torage|Scan')
+    see('more',['More'],'App sleep'); see('app-sleep',['More','App sleep.*'],'full power|Android 11'); see('battery',['More','Battery.*'],'drain|charge|Battery'); see('cache',['Cache'],'cache|Cache'); see('ram',['RAM'],'RAM'); see('storage',['Storage'],'torage|Scan')
     sh(f'am force-stop {P}'); launch(); time.sleep(14); see('full-power',['See which app holds RAM.*'],'full power|Pair|Developer|Wi-Fi'); sh('input keyevent 4')
     sh(f'am force-stop {P}'); launch(); time.sleep(14); see('clean',['Clean'],'.'); time.sleep(20); shot('clean-later'); say([t for t,*_ in nodes() if t][:25])
 def ask(code): # Android 11 and older: one tap by the user
