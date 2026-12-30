@@ -1,0 +1,44 @@
+api 33 13 Current WebView Update Service state
+  Current WebView package (name, version): (com.google.android.webview, 109.0.5414.123)
+
+## 2.7, then 3.0 over it
+old.apk All files should be loaded. Notifying the device.
+om.rudra24.boost.MainActivity } Status: ok LaunchState: COLD Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 2565 WaitTime: 2574 Complete
+new All files should be loaded. Notifying the device. version 31
+om.rudra24.boost.MainActivity } Status: ok LaunchState: COLD Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 2303 WaitTime: 2304 Complete
+top com.rudra24.boost2/com.rudra24.boost.MainActivity} alive True
+first install kept ['lastUpdateTime=2026-12-30 07:14:55', 'firstInstallTime=2026-12-30 07:14:28']
+jobs [('3301', 'com.rudra24.boost.fp.SleepJob'), ('4401', 'com.rudra24.boost.fp.UpdJob')]
+texts []
+ost2"
+data="7"
+arg="--pct-syskeys" mCurArgData="null" mNextArg=5 argwas="--pct-syskeys" nextarg="0"
+data="0"
+arg="--throttle" mCurArgData="null" mNextArg=7 argwas="--throttle" nextarg="120"
+data="120"
+urrent task has been brought to the front Status: ok LaunchState: UNKNOWN (0) Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity WaitTime: 561 Complete
+crash: []
+js errors: ['12-30 07:15:01.368  5106  5106 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:15:28.264  5106  5106 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:15:29.218  5106  5106 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:15:31.132  5106  5106 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:15:36.341  5106  5106 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:15:39.478  5106  5106 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:15:40.313  5106  5106 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:15:44.871  5106  5106 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)']
+127.0.0.1 localhost
+10.0.2.2 rudra24-boost.vercel.app
+126
+
+## 2.7 updates itself to 3.0
+old.apk All files should be loaded. Notifying the device.
+om.rudra24.boost.MainActivity } Status: ok LaunchState: COLD Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 1944 WaitTime: 1947 Complete
+31 without a tap after None
+version 27
+task has been brought to the front Status: ok LaunchState: HOT Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 310 WaitTime: 329 Complete
+log []
+crash: []
+js errors: []
+
+## 3.0 updates itself to the next one
+new.apk All files should be loaded. Notifying the device.
+om.rudra24.boost.MainActivity } Status: ok LaunchState: COLD Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 1478 WaitTime: 1480 Complete
+99 without a tap after None
+version 31
+task has been brought to the front Status: ok LaunchState: HOT Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 416 WaitTime: 418 Complete
+log []
+crash: []
+js errors: ['12-30 07:18:27.299  8368  8368 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.setLang is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:18:27.585  8368  8368 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:20:33.326  8368  8368 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)']
