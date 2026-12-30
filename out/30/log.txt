@@ -1,0 +1,50 @@
+api 30 11 Current WebView Update Service state
+  Current WebView package (name, version): (com.google.android.webview, 83.0.4103.106)
+
+## 2.7, then 3.0 over it
+old.apk All files should be loaded. Notifying the device.
+om.rudra24.boost.MainActivity } Status: ok LaunchState: COLD Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 2332 WaitTime: 2337 Complete
+new All files should be loaded. Notifying the device. version 31
+/com.rudra24.boost.MainActivity } Status: ok LaunchState: WARM Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 531 WaitTime: 532 Complete
+top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+first install kept ['firstInstallTime=2026-12-30 07:13:49', 'lastUpdateTime=2026-12-30 07:14:14']
+jobs [('3301', 'com.rudra24.boost.fp.SleepJob'), ('4401', 'com.rudra24.boost.fp.UpdJob')]
+texts []
+ost2"
+data="7"
+arg="--pct-syskeys" mCurArgData="null" mNextArg=5 argwas="--pct-syskeys" nextarg="0"
+data="0"
+arg="--throttle" mCurArgData="null" mNextArg=7 argwas="--throttle" nextarg="120"
+data="120"
+task has been brought to the front Status: ok LaunchState: HOT Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 427 WaitTime: 429 Complete
+crash: []
+js errors: ['12-30 07:14:49.598  5872  5872 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:52.146  5872  5872 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:52.271  5872  5872 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:52.520  5872  5872 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:52.869  5872  5872 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:53.879  5872  5872 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:54.610  5872  5872 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:56.235  5872  5872 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)']
+127.0.0.1 localhost
+10.0.2.2 rudra24-boost.vercel.app
+139
+
+## 2.7 updates itself to 3.0
+old.apk All files should be loaded. Notifying the device.
+/com.rudra24.boost.MainActivity } Status: ok LaunchState: COLD Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 829 WaitTime: 830 Complete
+tap Update
+tap Update now
+confirm Install
+31 after 0s
+version 31
+/com.rudra24.boost.MainActivity } Status: ok LaunchState: WARM Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 540 WaitTime: 548 Complete
+log []
+crash: []
+js errors: ['12-30 07:16:02.390  7153  7153 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.setLang is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:16:03.068  7153  7153 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)']
+
+## 3.0 updates itself to the next one
+new.apk All files should be loaded. Notifying the device.
+/com.rudra24.boost.MainActivity } Status: ok LaunchState: COLD Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 697 WaitTime: 698 Complete
+tap Update
+tap Update now
+confirm None
+99 after None
+version 31
+tly running top-most instance. Status: ok LaunchState: UNKNOWN (0) Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity TotalTime: 0 WaitTime: 2 Complete
+log []
+crash: []
+js errors: ['12-30 07:16:18.175  7458  7458 I chromium: [INFO:CONSOLE(322)] "Uncaught TypeError: Cannot read property \'replaceWith\' of null", source: file:///android_asset/web/js/app.js (322)', '12-30 07:16:18.185  7458  7458 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.setLang is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:16:20.891  7458  7458 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '58 I chromium: [INFO:CONSOLE(18)] "Uncaught SyntaxError: Failed to execute \'matches\' on \'Element\': \'.tog, .row:has(.tog)\' is not a valid selector.", source: file:///android_asset/web/js/motion.js (18)', '58 I chromium: [INFO:CONSOLE(18)] "Uncaught SyntaxError: Failed to execute \'matches\' on \'Element\': \'.tog, .row:has(.tog)\' is not a valid selector.", source: file:///android_asset/web/js/motion.js (18)', '58 I chromium: [INFO:CONSOLE(18)] "Uncaught SyntaxError: Failed to execute \'matches\' on \'Element\': \'.tog, .row:has(.tog)\' is not a valid selector.", source: file:///android_asset/web/js/motion.js (18)', '12-30 07:16:53.375  7458  7458 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:18:26.024  7458  7458 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)']
