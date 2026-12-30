@@ -1,0 +1,21 @@
+api 26 8.0.0 Current WebView Update Service state
+  Current WebView package (name, version): (com.android.chrome, 69.0.3497.100)
+
+## 2.7, then 3.0 over it
+old.apk Success
+2/com.rudra24.boost.MainActivity } Status: ok Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity ThisTime: 1402 TotalTime: 1402 WaitTime: 1427 Complete
+new Success version 31
+2/com.rudra24.boost.MainActivity } Status: ok Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity ThisTime: 1025 TotalTime: 1025 WaitTime: 1150 Complete
+top com.rudra24.boost2/com.rudra24.boost.MainActivity alive True
+first install kept ['firstInstallTime=2026-12-30 07:13:54', 'lastUpdateTime=2026-12-30 07:14:19']
+jobs [('3301', 'com.rudra24.boost.fp.SleepJob'), ('4401', 'com.rudra24.boost.fp.UpdJob')]
+texts ['Rudra24 Boost phone preview', 'Updated to version 3.0.0']
+ost2"
+data="7"
+arg="--pct-syskeys" mCurArgData="null" mNextArg=5 argwas="--pct-syskeys" nextarg="0"
+data="0"
+arg="--throttle" mCurArgData="null" mNextArg=7 argwas="--throttle" nextarg="120"
+data="120"
+nt task has been brought to the front Status: ok Activity: com.rudra24.boost2/com.rudra24.boost.MainActivity ThisTime: 175 TotalTime: 175 WaitTime: 190 Complete
+crash: []
+js errors: ['12-30 07:14:48.447  4988  4988 I chromium: [INFO:CONSOLE(76)] "Uncaught ReferenceError: ENG is not defined", source: file:///android_asset/web/js/eng.js (76)', '12-30 07:14:48.449  4988  4988 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:54.973  4988  4988 I chromium: [INFO:CONSOLE(76)] "Uncaught ReferenceError: ENG is not defined", source: file:///android_asset/web/js/eng.js (76)', '12-30 07:14:54.983  4988  4988 I chromium: [INFO:CONSOLE(76)] "Uncaught ReferenceError: ENG is not defined", source: file:///android_asset/web/js/eng.js (76)', '12-30 07:14:54.985  4988  4988 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)', '12-30 07:14:58.446  4988  4988 I chromium: [INFO:CONSOLE(76)] "Uncaught ReferenceError: ENG is not defined", source: file:///android_asset/web/js/eng.js (76)', '12-30 07:14:58.446  4988  4988 I chromium: [INFO:CONSOLE(76)] "Uncaught ReferenceError: ENG is not defined", source: file:///android_asset/web/js/eng.js (76)', '12-30 07:14:58.446  4988  4988 I chromium: [INFO:CONSOLE(9)] "Uncaught TypeError: N.power is not a function", source: file:///android_asset/web/js/p3.js (9)']
