@@ -1,9 +1,8 @@
-127.0.0.1 - - [30/Dec/2026 07:28:17] "GET /latest.json HTTP/1.1" 200 -
-127.0.0.1 - - [30/Dec/2026 07:28:17] "GET /latest.json HTTP/1.1" 200 -
-127.0.0.1 - - [30/Dec/2026 07:28:53] "GET /latest.json HTTP/1.1" 200 -
-127.0.0.1 - - [30/Dec/2026 07:28:54] "GET /new.apk HTTP/1.1" 200 -
-127.0.0.1 - - [30/Dec/2026 07:29:06] "GET /latest.json HTTP/1.1" 200 -
-127.0.0.1 - - [30/Dec/2026 07:29:24] "GET /latest.json HTTP/1.1" 200 -
-127.0.0.1 - - [30/Dec/2026 07:29:24] "GET /latest.json HTTP/1.1" 200 -
-127.0.0.1 - - [30/Dec/2026 07:29:59] "GET /latest.json HTTP/1.1" 200 -
-127.0.0.1 - - [30/Dec/2026 07:30:00] "GET /next.apk HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 07:39:33] "GET /latest.json HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 07:40:04] "GET /latest.json HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 07:40:04] "GET /new.apk HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 07:40:14] "GET /latest.json HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 07:40:59] "GET /latest.json HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 07:41:01] "GET /latest.json HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 07:41:35] "GET /latest.json HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 07:41:35] "GET /next.apk HTTP/1.1" 200 -
