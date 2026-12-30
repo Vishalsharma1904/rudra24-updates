@@ -1,0 +1,35 @@
+# Boost 3 phone: tries the update on Android emulators, with a throwaway key and a feed on the runner. Touches no live file, uses no secret.
+name: boost-emulator
+on: { push: { branches: [boost-emulator], paths: [t/**, .github/workflows/emulator.yml] } }
+permissions: {}
+jobs:
+  t:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions: { contents: write }
+    strategy: { fail-fast: false, matrix: { api: [26, 30, 33, 35] } }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: boost, path: live, persist-credentials: false }
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          python3 t/make.py
+          (cd /tmp/site && sudo nohup python3 $GITHUB_WORKSPACE/t/serve.py > /tmp/serve.log 2>&1 &)
+      - uses: ReactiveCircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
+        with:
+          api-level: "${{ matrix.api }}"
+          arch: x86_64
+          target: google_apis
+          profile: pixel_4
+          ram-size: 3072M
+          cores: 4
+          disable-animations: true
+          script: python3 t/run.py ${{ matrix.api }}
+      - if: always()
+        run: |
+          cp /tmp/serve.log out/${{ matrix.api }}/serve.txt || true
+          git config user.name test; git config user.email test@users.noreply.github.com
+          git add -A out; git commit -qm "results ${{ matrix.api }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin boost-emulator && git push -q origin HEAD:boost-emulator && break; sleep 5; done
