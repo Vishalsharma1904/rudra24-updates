@@ -15,9 +15,9 @@ def top(): m=re.findall(r'(?:mResumedActivity|topResumedActivity|ResumedActivity
 def nodes():
     sh('uiautomator dump /sdcard/u.xml',40); x=sh('cat /sdcard/u.xml')
     return [(m[1] or m[2],*map(int,m.group(3,4,5,6))) for m in re.finditer(r'text="([^"]*)"[^>]*?content-desc="([^"]*)"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)]
-def tap(rx,tries=6):
+def tap(rx,tries=6): # the lowest match: the tab bar, not a row of the same name
     for _ in range(tries):
-        for t,a,b,c,d in nodes():
+        for t,a,b,c,d in sorted(nodes(),key=lambda x:-x[4]):
             if re.fullmatch(rx,t or '',re.I) and c>a and d>b: sh(f'input tap {(a+c)//2} {(b+d)//2}'); return t
         time.sleep(2)
 def wait(code,secs):
@@ -46,11 +46,11 @@ def see(name,path,want): # tap through to a screen and look for what must stand 
     launch(); time.sleep(3)
     for x in path: 
         if not tap(x,4): shot('fail-'+name); return say('FAIL',name,': cannot find',x,[t for t,*_ in nodes() if t][:20])
-        time.sleep(3)
+        time.sleep(6)
     ts=[t for t,*_ in nodes() if t]; shot(name); say('PASS' if any(re.search(want,t) for t in ts) else 'FAIL',name,ts[:40])
 def screens():
     fresh('new.apk'); sh(f'appops set {P} GET_USAGE_STATS allow'); launch(); time.sleep(22)
-    see('more',['More'],'App sleep'); see('app-sleep',['More','App sleep.*'],'full power|Android 11'); see('battery',['More','Battery.*'],'drain|charge|Battery'); see('cache',['Cache'],'cache|Cache'); see('ram',['RAM'],'RAM'); see('storage',['Storage'],'torage|Scan')
+    see('more',['More'],'App sleep'); see('app-sleep',['More','App sleep.*'],'full power|Android 11'); see('battery',['More','Battery.*'],'drain|charge|Battery'); see('cache',['Cache'],'cache|Cache'); see('ram',['RAM'],'RAM'); see('storage',['Storage'],'free|khaali|Largest|Scan')
     sh(f'am force-stop {P}'); launch(); time.sleep(14); see('full-power',['See which app holds RAM.*'],'full power|Pair|Developer|Wi-Fi'); sh('input keyevent 4')
     sh(f'am force-stop {P}'); launch(); time.sleep(14); see('clean',['Clean'],'.'); time.sleep(20); shot('clean-later'); say([t for t,*_ in nodes() if t][:25])
 def ask(code): # Android 11 and older: one tap by the user
