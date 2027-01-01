@@ -1,9 +1,9 @@
 {
- "versionCode": 27,
- "version": "2.7.0",
- "apk": "Rudra24-Boost-2.7.apk",
- "sha256": "f3c791fc31295a48e30cc7d0faa2ae50fc96299290ec457a4cf1b299781d49cf",
- "size": 462887,
- "notesEn": "One Update button, updates that install by themselves, a new widget, battery repair, security check and internet test.",
- "notesHi": "Ek Update button, khud lagne wale update, naya widget, battery sudhaar, suraksha jaanch aur internet test."
+ "versionCode": 29,
+ "version": "2.9",
+ "apk": "Rudra24-Boost-2.9.apk",
+ "sha256": "aa72f36dc692e0f98d5ce81b02c04bd6b52cc67927713419f9f7c7fcaeb5a6ac",
+ "size": 458791,
+ "notesEn": "Version 2.9: refreshed look and small improvements.",
+ "notesHi": "Version 2.9: naya look aur chhote sudhaar."
 }
